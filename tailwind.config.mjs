@@ -5,39 +5,41 @@ export default {
   content: ['./src/**/*.{astro,html,js,jsx,md,mdx,svelte,ts,tsx,vue}'],
   theme: {
     extend: {
-      // Koyu tema (Kasım 2026): zemin Otomotiv İnsanı'nın koyu kahvesi, yazı kırık beyaz/bej.
-      // Adlar eski açık temadan kaldı: ink = ana yazı rengi, paper = sayfa zemini.
+      // Yalnız-yazı denemesi (27 Kas 2026): siyah-beyaz, tek dikkat rengi turkuaz (vurgu).
+      // Kural: siyah = lamba sönük, turkuaz = lamba yanık; turkuaz yalnız dikkat noktalarında.
+      // Eski adlar korunuyor ki sayfalar değişmeden yeni renge geçsin:
+      // ink = ana yazı, paper = sayfa zemini, accent = artık siyah (bağlantı ve etiketler).
       colors: {
-        // Üst şerit (logo + menü) açık kalır; logo beyaz zemin için çizildi.
-        serit: { zemin: '#faf7f2', cizgi: '#e7ddcf', metin: '#5f5648', vurgu: '#a5532f' },
-        ink: '#faf7f2',
-        accent: '#e8a07a',
-        // Mavi = veri ve kaynak. Logodaki mavinin açık tonu.
-        veri: '#88afdd',
-        paper: '#453629',
-        sand: '#3c2f24',
-        // Kartlar ve kutular (eski bg-white): zeminden bir ton açık.
-        kart: '#4f3e30',
-        'warm-border': '#6a5540',
-        'warm-700': '#ddd0ba',
-        'warm-600': '#cdbfa7',
-        'warm-500': '#c0b49f',
-        'warm-400': '#b0a38c',
+        serit: { zemin: '#ffffff', cizgi: '#111111', metin: '#111111', vurgu: '#111111' },
+        ink: '#111111',
+        accent: '#111111',
+        vurgu: '#007179',
+        // "Mavi = veri ve kaynak" kuralı denemede askıda: tek renk kuralı gereği siyah.
+        veri: '#111111',
+        paper: '#ffffff',
+        sand: '#f4f4f4',
+        kart: '#ffffff',
+        'warm-border': '#d6d6d6',
+        'warm-700': '#222222',
+        'warm-600': '#333333',
+        'warm-500': '#6b6b6b',
+        'warm-400': '#737373',
       },
       typography: () => {
-        const koyu = {
-          '--tw-prose-body': '#ddd0ba', '--tw-prose-headings': '#faf7f2', '--tw-prose-lead': '#cdbfa7',
-          '--tw-prose-links': '#e8a07a', '--tw-prose-bold': '#faf7f2', '--tw-prose-counters': '#b5a994',
-          '--tw-prose-bullets': '#7c6448', '--tw-prose-hr': '#6a5540', '--tw-prose-quotes': '#faf7f2',
-          '--tw-prose-quote-borders': '#7c6448', '--tw-prose-captions': '#b5a994', '--tw-prose-code': '#faf7f2',
-          '--tw-prose-pre-code': '#ddd0ba', '--tw-prose-pre-bg': '#3c2f24', '--tw-prose-th-borders': '#7c6448',
-          '--tw-prose-td-borders': '#5c4a39',
+        const acik = {
+          '--tw-prose-body': '#111111', '--tw-prose-headings': '#111111', '--tw-prose-lead': '#333333',
+          '--tw-prose-links': '#007179', '--tw-prose-bold': '#111111', '--tw-prose-counters': '#6b6b6b',
+          '--tw-prose-bullets': '#111111', '--tw-prose-hr': '#d6d6d6', '--tw-prose-quotes': '#111111',
+          '--tw-prose-quote-borders': '#111111', '--tw-prose-captions': '#6b6b6b', '--tw-prose-code': '#111111',
+          '--tw-prose-pre-code': '#111111', '--tw-prose-pre-bg': '#f4f4f4', '--tw-prose-th-borders': '#111111',
+          '--tw-prose-td-borders': '#d6d6d6',
         };
-        return { DEFAULT: { css: koyu }, stone: { css: koyu } };
+        return { DEFAULT: { css: acik }, stone: { css: acik } };
       },
       fontFamily: {
         sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
-        serif: ['Fraunces', 'Georgia', 'Cambria', 'Times New Roman', 'serif'],
+        // Tek yazı tipi: eski serif sınıfları da Inter'e düşer.
+        serif: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
       },
     },
   },

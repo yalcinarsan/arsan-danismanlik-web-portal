@@ -3,6 +3,9 @@ import BaseLayout from './BaseLayout.astro';
 import TableOfContents from '../components/TableOfContents.astro';
 import OtomotivInsaniCagri from '../components/OtomotivInsaniCagri.astro';
 import { getCollection } from 'astro:content';
+import Sembol from '../components/semboller/Sembol.astro';
+import VitesSemasi from '../components/semboller/VitesSemasi.astro';
+import { SERI_SEMBOL } from '../lib/semboller';
 
 interface Heading {
   depth: number;
@@ -84,13 +87,28 @@ const articleLd = {
   {url && <meta property="article:opensource_url" content={url} slot="head" />}
 
   <div class="mx-auto max-w-5xl px-4 py-12">
-    <header class="max-w-2xl mb-10">
-      <p class="text-sm text-accent font-medium mb-2">
-        {seriEtiketleri[seri] ?? seri} · {seriBaslik ?? `Bölüm ${seriNo}`}
-      </p>
-      <h1 class="text-3xl font-semibold text-ink mb-2">{title}</h1>
-      <p class="text-sm text-warm-500">{tarihStr}</p>
+    {/* Yalnız-yazı denemesi: dizinin sembolü, büyük başlık; sağda dizide gezinmek için vites şeması. */}
+    <header class="makale-bas">
+      <div>
+        <div class="mb-[1.1rem]"><Sembol ad={SERI_SEMBOL[seri]} boy="2.6rem" /></div>
+        <p class="text-[0.95rem] text-warm-500 mb-3">
+          <a href="/makaleler" class="underline underline-offset-[0.2em]">{seriEtiketleri[seri] ?? seri}</a> · {seriBaslik ?? `Bölüm ${seriNo}`}
+        </p>
+        <h1 class="makale-baslik">{title}</h1>
+        <p class="text-[0.95rem] text-warm-500 mt-4">{tarihStr}</p>
+      </div>
+      {seriMakaleleri.length > 1 && (
+        <div class="vites-kutu">
+          <VitesSemasi
+            bolumler={seriMakaleleri.map((a) => ({ no: a.data.seriNo, href: `/makaleler/${a.slug}`, title: a.data.title }))}
+            guncel={seriNo}
+            boy={1.35}
+          />
+          <span>{seriMakaleleri.length} bölüm</span>
+        </div>
+      )}
     </header>
+    <div class="serit mb-10"></div>
 
     {kapakGorseli && (
       <figure class="article-cover mb-12">
@@ -113,7 +131,7 @@ const articleLd = {
 
     <div class="flex gap-12 justify-center">
       <article class="max-w-2xl min-w-0 flex-1">
-      <div class="prose prose-stone max-w-none prose-headings:font-semibold prose-headings:scroll-mt-20 prose-a:text-accent prose-figcaption:text-center prose-figcaption:text-warm-500 prose-img:cursor-zoom-in">
+      <div class="prose prose-stone max-w-none prose-headings:font-semibold prose-headings:scroll-mt-20 prose-a:text-vurgu prose-a:underline-offset-[0.18em] hover:prose-a:decoration-2 prose-figcaption:text-center prose-figcaption:text-warm-500 prose-img:cursor-zoom-in">
         <slot />
       </div>
       <footer class="mt-16 pt-8 border-t border-warm-border">
@@ -165,7 +183,7 @@ const articleLd = {
       align-items: center;
       justify-content: center;
       padding: 2rem;
-      background: rgba(20, 16, 12, 0.9);
+      background: rgba(17, 17, 17, 0.92);
       cursor: zoom-out;
     }
     #lightbox.open { display: flex; }
@@ -177,17 +195,16 @@ const articleLd = {
       background: #fff;
       padding: 1rem;
       box-sizing: border-box;
-      border-radius: 6px;
       box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
     }
   </style>
   <style is:global>
     /* Mavi = veri ve kaynak: dipnotlar ve "Kaynaklar ve Referanslar" bölümü. */
-    .prose a[data-footnote-ref], .prose section[data-footnotes] a { color: #88afdd; }
-    .prose h2[id^="kaynaklar"], .prose h2[id^="kaynaklar"] ~ * strong, .prose h2[id^="kaynaklar"] ~ * a { color: #88afdd; }
-    .prose h2[id^="kaynaklar"] ~ ul > li::marker { color: #88afdd; }
+    .prose a[data-footnote-ref], .prose section[data-footnotes] a { color: #111; }
+    .prose h2[id^="kaynaklar"], .prose h2[id^="kaynaklar"] ~ * strong, .prose h2[id^="kaynaklar"] ~ * a { color: #111; }
+    .prose h2[id^="kaynaklar"] ~ ul > li::marker { color: #6b6b6b; }
     /* Saydam zeminli grafik görselleri koyu kahvede okunmaz; krem zemin verilir. */
-    .prose img { background-color: #faf7f2; }
+    .prose img { background-color: #fff; }
     .prose a[data-footnote-ref] {
       font-weight: 700;
       text-decoration: none;
@@ -199,6 +216,23 @@ const articleLd = {
     }
     .prose a[data-footnote-ref]::after {
       content: ']';
+    }
+    /* Yalnız-yazı denemesi: makale başı, metin boyu, "Önemli bir…" paragraflarında yanık uyarı lambası. */
+    .makale-bas { display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: end; margin: 1.5rem 0 2.25rem; }
+    .makale-baslik { font-weight: 600; font-size: clamp(2rem, 4.2vw, 3.2rem); line-height: 1.08; letter-spacing: -.035em; max-width: 17em; margin: 0; color: #111; }
+    .vites-kutu { text-align: center; font-size: .8rem; color: #6b6b6b; line-height: 1.4; }
+    .vites-kutu .vites { margin: 0 auto .35rem; }
+    .prose { font-size: 1.0625rem; line-height: 1.7; }
+    .prose h2, .prose h3 { letter-spacing: -.02em; }
+    .prose a { text-decoration-thickness: 1px; text-underline-offset: .2em; }
+    .prose a:hover { text-decoration-thickness: 2px; }
+    .prose .onemli { display: grid; grid-template-columns: auto 1fr; gap: .85rem; align-items: start; margin: 1.25em 0; }
+    .prose .onemli .sembol { width: 1.45rem; height: 1.45rem; color: #007179; margin-top: .2rem; }
+    .prose .onemli p { margin: 0; }
+    @media (max-width: 760px) {
+      .makale-bas { grid-template-columns: 1fr; gap: 1.5rem; margin-top: .5rem; }
+      .vites-kutu { text-align: left; }
+      .vites-kutu .vites { margin: 0 0 .35rem; }
     }
     /* Dar ekranda geniş tablolar sayfayı taşırmasın; tablo kendi içinde yatay kayar. */
     @media (max-width: 640px) {
@@ -234,23 +268,21 @@ const articleLd = {
 
   <style is:global>
     /* Mavi = veri ve kaynak: dipnotlar ve "Kaynaklar ve Referanslar" bölümü. */
-    .prose a[data-footnote-ref], .prose section[data-footnotes] a { color: #88afdd; }
-    .prose h2[id^="kaynaklar"], .prose h2[id^="kaynaklar"] ~ * strong, .prose h2[id^="kaynaklar"] ~ * a { color: #88afdd; }
-    .prose h2[id^="kaynaklar"] ~ ul > li::marker { color: #88afdd; }
+    .prose a[data-footnote-ref], .prose section[data-footnotes] a { color: #111; }
+    .prose h2[id^="kaynaklar"], .prose h2[id^="kaynaklar"] ~ * strong, .prose h2[id^="kaynaklar"] ~ * a { color: #111; }
+    .prose h2[id^="kaynaklar"] ~ ul > li::marker { color: #6b6b6b; }
     /* Saydam zeminli grafik görselleri koyu kahvede okunmaz; krem zemin verilir. */
-    .prose img { background-color: #faf7f2; }
+    .prose img { background-color: #fff; }
     .xref-popover {
       position: fixed;
       z-index: 60;
       display: none;
       max-width: 380px;
       padding: 0.7rem 0.85rem;
-      background: #fffdf9;
-      color: #2c2620;
-      border: 1px solid #e7ddcf;
-      border-top: 3px solid #b5623c;
-      border-radius: 8px;
-      box-shadow: 0 10px 34px rgba(44, 38, 32, 0.18);
+      background: #fff;
+      color: #111;
+      border: 1px solid #111;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
       font-size: 0.85rem;
       line-height: 1.55;
     }
@@ -262,18 +294,18 @@ const articleLd = {
     .xref-popover-title {
       font-weight: 700;
       font-size: 0.78rem;
-      color: #b5623c;
+      color: #111;
       margin-bottom: 0.3rem;
     }
-    .xref-popover-body { color: #3d362e; }
+    .xref-popover-body { color: #111; }
     .xref-popover-hint {
       margin-top: 0.5rem;
       padding-top: 0.4rem;
-      border-top: 1px solid #efe7d9;
+      border-top: 1px solid #d6d6d6;
       font-size: 0.72rem;
-      color: #8a7f6e;
+      color: #6b6b6b;
     }
-    .xref-popover-loading { color: #8a7f6e; font-style: italic; }
+    .xref-popover-loading { color: #6b6b6b; font-style: italic; }
     @media (prefers-reduced-motion: reduce) {
       .xref-popover.open { animation: none; }
     }

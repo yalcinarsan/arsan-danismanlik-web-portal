@@ -1,33 +1,35 @@
 ---
+// Yalnız-yazı denemesi: üstte noktalı ayraç; solda kuruluş cümlesi, sağda künye.
+// Metinler eski alt bilgiyle birebir aynı, yalnız yerleri değişti.
 import { SITE_EPOSTA } from '../lib/site';
 const year = new Date().getFullYear();
 ---
-<footer class="border-t border-warm-border mt-16">
-  <div class="mx-auto max-w-5xl px-4 py-10 text-sm text-warm-500 space-y-6">
-    <div class="flex flex-col sm:flex-row sm:justify-between gap-4">
-      <div>
+<footer class="mt-20">
+  <div class="mx-auto max-w-5xl px-4">
+    <div class="serit"></div>
+    <div class="grid gap-8 py-10 pb-14 md:grid-cols-[1.4fr_1fr] md:gap-12">
+      <p class="m-0 max-w-[26em] text-[1.15rem] font-medium leading-relaxed tracking-[-0.01em] text-ink">
+        Arsan Danışmanlık, 2009 yılında
+        <a href="https://x.com/yalcinarsan" target="_blank" rel="noopener noreferrer" class="underline underline-offset-[0.2em]">Yalçın Arsan</a>
+        tarafından kurulmuş, otomotiv sektörüne özel bir danışmanlık şirketidir.
+      </p>
+      <div class="text-sm leading-[1.8] text-warm-500">
         <p class="font-medium text-ink">Arsan Danışmanlık Tic. Ltd. Şti.</p>
         <p>Fatih Sultan Mehmet Mah, Buyaka İş Kule 3, 34771 Ümraniye/İstanbul</p>
-        <p class="mt-2"><a href="/hakkimizda" class="hover:text-accent">Hakkımızda</a></p>
-      </div>
-      <div class="sm:text-right">
-        <p><a href="tel:+905336806710" class="hover:text-accent">+90 533 680 6710</a></p>
         <p>
-          <a href={`mailto:${SITE_EPOSTA}`} class="hover:text-accent">
-            {SITE_EPOSTA}
-          </a>
+          <a href="tel:+905336806710" class="underline underline-offset-[0.2em] hover:text-ink">+90 533 680 6710</a> ·
+          <a href={`mailto:${SITE_EPOSTA}`} class="underline underline-offset-[0.2em] hover:text-ink">{SITE_EPOSTA}</a>
         </p>
-        <p class="mt-2"><a href="/kvkk" class="hover:text-accent">Kişisel Verilerin Korunması</a></p>
+        <p>
+          <a href="/hakkimizda" class="underline underline-offset-[0.2em] hover:text-ink">Hakkımızda</a> ·
+          <a href="/kvkk" class="underline underline-offset-[0.2em] hover:text-ink">Kişisel Verilerin Korunması</a>
+        </p>
+        <p class="mt-4 text-xs leading-relaxed text-warm-500">
+          © {year} Arsan Danışmanlık Tic. Ltd. Şti. Bu sitede yer alan yorum, bilgi ve içeriğin her hakkı saklıdır;
+          <strong class="font-medium text-ink">kaynak belirtilerek alıntı yapılabilir</strong>, onay alınmadan herhangi bir
+          bağlamda kullanılamaz.
+        </p>
       </div>
     </div>
-    <p class="text-xs text-warm-400 border-t border-warm-border pt-6 leading-relaxed">
-      © {year} Arsan Danışmanlık Tic. Ltd. Şti. 2009 yılında
-      <a href="https://x.com/yalcinarsan" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline">
-        Yalçın Arsan
-      </a>
-      tarafından kurulmuş, otomotiv sektörüne özel bir danışmanlık şirketidir. Bu sitede yer alan yorum, bilgi ve
-      içeriğin her hakkı saklıdır; <strong class="font-medium">kaynak belirtilerek alıntı yapılabilir</strong>, onay
-      alınmadan herhangi bir bağlamda kullanılamaz.
-    </p>
   </div>
 </footer>

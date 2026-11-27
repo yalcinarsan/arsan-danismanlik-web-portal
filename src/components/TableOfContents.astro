@@ -45,7 +45,7 @@ const items = headings.filter((h) => h.depth === 2 || h.depth === 3);
       links.forEach((link) => {
         const active = link.dataset.target === slug;
         link.classList.toggle('text-accent', active);
-        link.classList.toggle('border-accent', active);
+        link.classList.toggle('border-vurgu', active);
         link.classList.toggle('font-medium', active);
         link.classList.toggle('text-warm-500', !active);
       });

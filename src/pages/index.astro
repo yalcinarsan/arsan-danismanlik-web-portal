@@ -1,7 +1,12 @@
 ---
+// Yalnız-yazı denemesi (27 Kas 2026): büyük başlık, "etiket | açıklama" listeleri,
+// semboller ve tek dikkat rengi. Metinler eski ana sayfayla birebir aynı; yalnız yerleri değişti.
+// Büyük başlık Yalçın'ın (27 Kas): "Otomotiv & elektrifikasyon" ince ve silik, "Yönetim Danışmanlığı" güçlü.
 import BaseLayout from '../layouts/BaseLayout.astro';
-import OtomotivSistemiKarti from '../components/OtomotivSistemiKarti.astro';
-import OtomotivInsaniKarti from '../components/OtomotivInsaniKarti.astro';
+import Sembol from '../components/semboller/Sembol.astro';
+import { getCollection } from 'astro:content';
+import { SERI_SEMBOL, SERI_AD, tarihYaz } from '../lib/semboller';
+import { frontmatter as oi } from '../icerik/oi-cagri.md';
 
 const kimizNeYapariz = [
   {
@@ -18,60 +23,148 @@ const kimizNeYapariz = [
   },
 ];
 
-const pillars = [
+const urunler = [
+  {
+    href: oi.link_hedef,
+    sembol: 'direksiyon' as const,
+    ad: 'Otomotiv İnsanı',
+    altAd: 'Otomotive özgü İnsan Kaynağı Portalı',
+    rozet: 'Yeni ürün',
+    text: oi.metin,
+  },
+  {
+    href: '/otomotiv-satis-dagitim-sistemi/',
+    sembol: 'arac' as const,
+    ad: 'Otomotiv Satış Ağı (OSA)',
+    rozet: 'Yeni ürün',
+    text: 'Türkiye’de yapılanmasını kuran otomotiv markaları için işletim modeli tasarımı ile konfigüre edilebilir bir platformu bir araya getiriyoruz. Siparişten tekil araç/VIN takibi ve teslimata uzanan ilk operasyonel kapsamı markaya göre kuruyoruz.',
+  },
+];
+
+const sitede = [
   {
     href: '/hizmetlerimiz',
+    sembol: 'anahtar' as const,
     title: 'Hizmetlerimiz',
     text: 'Otomotiv Satış Ağı’ndan elektrifikasyon ve yönetim danışmanlığına, kurumunuzun ihtiyacına göre şekillenen hizmetler.',
   },
   {
-    href: '/makaleler',
-    title: 'Makaleler',
-    text: 'Otomotiv elektrifikasyonu ve finansal analiz üzerine iki yazı dizisi — sektörün içinden, veriye dayalı yorumlar.',
-  },
-  {
     href: '/ev-verileri',
+    sembol: 'grafik' as const,
     title: 'EA (Elektrikli Araç) Verileri',
     text: 'IEA Global EV Outlook verisiyle dünya, Avrupa ve Türkiye elektrikli araç pazarının interaktif görünümü.',
   },
+  {
+    href: '/kariyer',
+    sembol: 'direksiyon' as const,
+    title: 'Kariyer',
+    text: 'Otomotiv elektrifikasyonunun yaratacağı dinamizm için ekip mi kuruyorsunuz?',
+  },
 ];
+
+const YAZI_ADET = 8;
+const yazilar = (await getCollection('articles', (a) => a.data.durum === 'yayında'))
+  .sort((a, b) => b.data.tarih.getTime() - a.data.tarih.getTime())
+  .slice(0, YAZI_ADET);
 ---
 <BaseLayout title="Ana Sayfa" description="Otomotiv ve elektrifikasyon odaklı yönetim danışmanlığı.">
-  <section class="mx-auto max-w-4xl px-4 pt-16 pb-4">
-    <h1 class="text-3xl sm:text-4xl font-semibold text-ink mb-2">Arsan Danışmanlık</h1>
-    <p class="text-lg text-warm-500 mb-12">Otomotiv ve elektrifikasyon odaklı yönetim danışmanlığı</p>
-  </section>
+  <div class="mx-auto max-w-5xl px-4">
+    <h1 class="cumle">
+      <span class="silik">Otomotiv &amp; elektrifikasyon odaklı</span>
+      <span class="guclu">Yönetim Danışmanlığı</span>
+    </h1>
 
-  <section class="mx-auto max-w-4xl px-4 pb-16 grid gap-8 sm:grid-cols-3">
-    {kimizNeYapariz.map((k) => (
-      <div>
-        <h2 class="text-lg font-semibold text-ink mb-2">{k.title}</h2>
-        <p class="text-sm text-warm-600 leading-relaxed">{k.text}</p>
-      </div>
-    ))}
-  </section>
+    <section class="bolum-blok">
+      <div class="serit"></div>
+      <ul class="liste">
+        {kimizNeYapariz.map((k) => (
+          <li class="satir">
+            <h2 class="etiket">{k.title}</h2>
+            <p class="aciklama">{k.text}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
 
-  {/* İki yeni ürün yan yana; mobilde alt alta (Otomotiv İnsanı önce). */}
-  <section class="mx-auto max-w-4xl px-4 pb-16 grid gap-6 sm:grid-cols-2">
-    <OtomotivInsaniKarti />
-    <OtomotivSistemiKarti etiket="Yeni ürün" yerlesim="dikey" />
-  </section>
+    <section class="bolum-blok">
+      <h2 class="bolum">Ürünler</h2>
+      <div class="serit"></div>
+      <ul class="liste">
+        {urunler.map((u) => (
+          <li class="satir">
+            <div class="etiket">
+              <Sembol ad={u.sembol} boy="1.1em" class="mr-[0.45em]" /><a href={u.href}>{u.ad}</a>
+              {u.altAd && <span class="alt-ad">{u.altAd}</span>}
+              <span class="rozet">{u.rozet}</span>
+            </div>
+            <p class="aciklama">{u.text}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
 
-  <div class="bg-sand">
-    <section class="mx-auto max-w-4xl px-4 py-16 grid gap-6 sm:grid-cols-3">
-      {pillars.map((p) => (
-        <a href={p.href} class={`block bg-paper border border-warm-border rounded-lg p-6 transition-colors ${p.href === '/ev-verileri' ? 'border-t-[3px] border-t-veri hover:border-veri' : 'hover:border-accent'}`}>
-          <h2 class="text-lg font-semibold text-ink mb-2">{p.title}</h2>
-          <p class="text-sm text-warm-600">{p.text}</p>
-        </a>
-      ))}
+    <section class="bolum-blok yazilar">
+      <h2 class="bolum">Yazılar</h2>
+      <div class="serit"></div>
+      <ul class="liste">
+        {yazilar.map((a) => (
+          <li class="satir">
+            <div class="tarih">{tarihYaz(a.data.tarih)}</div>
+            <div>
+              <a class="baslik" href={`/makaleler/${a.slug}`}>{a.data.title}</a>
+              <span class="seri"><Sembol ad={SERI_SEMBOL[a.data.seri]} boy="1.15em" class="mr-[0.4em] text-ink" />{SERI_AD[a.data.seri]}</span>
+            </div>
+          </li>
+        ))}
+      </ul>
+      <p class="mt-5"><a href="/makaleler" class="tum">Bütün yazılar ve diziler →</a></p>
+    </section>
+
+    <section class="bolum-blok">
+      <h2 class="bolum">Sitede</h2>
+      <div class="serit"></div>
+      <ul class="liste">
+        {sitede.map((s) => (
+          <li class="satir">
+            <div class="etiket"><Sembol ad={s.sembol} boy="1.1em" class="mr-[0.45em]" /><a href={s.href}>{s.title}</a></div>
+            <p class="aciklama">{s.text}</p>
+          </li>
+        ))}
+      </ul>
     </section>
   </div>
-
-  <section class="mx-auto max-w-4xl px-4 py-20 text-center">
-    <p class="text-warm-600 mb-4">Otomotiv elektrifikasyonunun yaratacağı dinamizm için ekip mi kuruyorsunuz?</p>
-    <a href="/kariyer" class="inline-block bg-accent text-paper px-5 py-2.5 rounded-md text-sm font-medium hover:opacity-90 transition-colors">
-      Kariyer sayfamıza göz atın
-    </a>
-  </section>
 </BaseLayout>
+
+<style>
+  .cumle { font-size: clamp(2.15rem, 5.3vw, 4.5rem); line-height: 1.06; margin: 6rem 0 6.5rem; }
+  .cumle .silik { display: block; font-weight: 300; color: #6b6b6b; letter-spacing: -.03em; }
+  .cumle .guclu { display: block; font-weight: 700; color: #111; letter-spacing: -.045em; }
+  .bolum-blok { margin: 0 0 5.5rem; }
+  .bolum { font-weight: 600; font-size: 1.6rem; line-height: 1.2; letter-spacing: -.02em; margin: 0 0 1rem; }
+  .liste { list-style: none; margin: 0; padding: 0; }
+  .satir {
+    display: grid; grid-template-columns: 16rem 1fr; gap: 2.5rem; align-items: baseline;
+    padding: 1.35rem 0; border-bottom: 1px solid #d6d6d6;
+  }
+  .etiket { font-size: 1.15rem; font-weight: 600; line-height: 1.35; letter-spacing: -.01em; margin: 0; }
+  .etiket a, .tum { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+  .etiket a:hover, .tum:hover { text-decoration-thickness: 2px; }
+  .aciklama { margin: 0; max-width: 38em; font-size: 1.0625rem; line-height: 1.65; }
+  .alt-ad { display: block; color: #6b6b6b; font-size: .9rem; font-weight: 400; margin: .2rem 0 0 1.55rem; }
+  .rozet {
+    display: table; background: #007179; color: #fff; font-size: .75rem; font-weight: 600;
+    letter-spacing: .02em; padding: .12rem .5rem; margin: .5rem 0 0 1.55rem;
+  }
+  .yazilar .satir { grid-template-columns: 10rem 1fr; padding: 1rem 0; }
+  .tarih { font-size: .9rem; color: #6b6b6b; font-variant-numeric: tabular-nums; }
+  .baslik { font-size: 1.15rem; font-weight: 500; line-height: 1.4; letter-spacing: -.01em; text-decoration: none; }
+  .baslik:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+  .seri { display: block; color: #6b6b6b; font-size: .9rem; margin-top: .2rem; }
+  .seri :global(.sembol) { vertical-align: -.22em; }
+
+  @media (max-width: 760px) {
+    .cumle { margin: 3.25rem 0 4rem; }
+    .bolum-blok { margin-bottom: 4rem; }
+    .satir, .yazilar .satir { grid-template-columns: 1fr; gap: .35rem; }
+  }
+</style>

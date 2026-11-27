@@ -1,0 +1,10 @@
+---
+export type SembolAdi = 'far' | 'fis' | 'aku' | 'grafik' | 'gosterge' | 'yakit' | 'vites' | 'direksiyon' | 'anahtar' | 'arac' | 'kemer' | 'uyari';
+interface Props {
+  ad: SembolAdi;
+  boy?: string;
+  class?: string;
+}
+const { ad, boy = '1em', class: sinif = '' } = Astro.props;
+---
+<svg class={`sembol ${sinif}`} width={boy} height={boy} aria-hidden="true"><use href={`#s-${ad}`} /></svg>

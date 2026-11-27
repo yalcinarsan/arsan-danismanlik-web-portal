@@ -3,6 +3,30 @@ import tailwind from '@astrojs/tailwind';
 import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 
+// Yalnız-yazı denemesi: "Önemli bir…" diye başlayan paragrafın yanına yanık uyarı lambası (turkuaz).
+// Sembolün kendisi sayfadaki sembol setinden (#s-uyari) gelir.
+function onemliLamba() {
+  const metin = (n) => (n.type === 'text' ? n.value : (n.children || []).map(metin).join(''));
+  const gez = (dugum) => {
+    if (!dugum.children) return;
+    dugum.children = dugum.children.map((c) => {
+      if (c.type === 'element' && c.tagName === 'p' && metin(c).trim().startsWith('Önemli bir')) {
+        return {
+          type: 'element', tagName: 'div', properties: { className: ['onemli'] },
+          children: [
+            { type: 'element', tagName: 'svg', properties: { className: ['sembol'], ariaHidden: 'true' },
+              children: [{ type: 'element', tagName: 'use', properties: { href: '#s-uyari' }, children: [] }] },
+            c,
+          ],
+        };
+      }
+      gez(c);
+      return c;
+    });
+  };
+  return (agac) => gez(agac);
+}
+
 export default defineConfig({
   site: 'https://arsandanismanlik.com.tr',
   integrations: [
@@ -20,6 +44,7 @@ export default defineConfig({
     }),
   ],
   markdown: {
+    rehypePlugins: [onemliLamba],
     remarkRehype: {
       footnoteLabel: 'Dipnotlar',
       footnoteBackLabel: (referenceIndex, rereferenceIndex) =>

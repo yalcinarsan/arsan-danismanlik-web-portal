@@ -169,7 +169,7 @@ const faqSchema = {
 
   <section class="mx-auto max-w-5xl px-4 py-10 sm:py-14">
     <figure class="overflow-hidden rounded-2xl border border-warm-border bg-kart shadow-sm">
-      <div class="relative aspect-[2/3] overflow-hidden bg-[#f5eedf] sm:aspect-[1672/1180]">
+      <div class="relative aspect-[2/3] overflow-hidden bg-sand sm:aspect-[1672/1180]">
         <iframe
           src={`${akisDemoAdresi}?embed=hero`}
           title="Siparişten teslimata otomotiv sistem akışı"
@@ -287,7 +287,7 @@ const faqSchema = {
     <div class="mt-9 overflow-hidden rounded-xl border border-warm-border">
       <div class="hidden grid-cols-2 bg-sand text-sm font-semibold text-ink sm:grid">
         <div class="p-4">Sabit ürün çekirdeği</div>
-        <div class="border-l border-white/15 p-4">Üreticiyle yapılandırılan alanlar</div>
+        <div class="border-l border-warm-border p-4">Üreticiyle yapılandırılan alanlar</div>
       </div>
       <div class="divide-y divide-warm-border bg-kart">
         {sabitVeYapilandirilan.map((satir) => (
@@ -372,21 +372,21 @@ const faqSchema = {
   <section class="bg-sand text-ink">
     <div class="mx-auto grid max-w-5xl gap-10 px-4 py-14 sm:py-20 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
       <div>
-        <p class="mb-3 text-sm font-semibold uppercase tracking-[0.14em] text-[#dc9a78]">Çalışan referans uygulama</p>
+        <p class="mb-3 text-sm font-semibold uppercase tracking-[0.14em] text-warm-500">Çalışan referans uygulama</p>
         <h2 class="text-3xl font-semibold text-ink">Çekirdek yapı çalışır ve test edilir</h2>
-        <p class="mt-5 text-lg leading-relaxed text-[#ddd5ca]">
+        <p class="mt-5 text-lg leading-relaxed text-warm-600">
           Üretici ve Bayi, aynı kalıcı veri üzerinde ayrı kullanıcı hesapları ve farklı yetkilerle çalışır.
         </p>
       </div>
       <ul class="grid gap-x-7 gap-y-4 sm:grid-cols-2">
         {calisanKapsam.map((madde) => (
-          <li class="flex gap-3 border-t border-white/15 pt-4 text-sm leading-relaxed text-[#ddd5ca]">
-            <span class="mt-1 text-[#dc9a78]" aria-hidden="true">✓</span>
+          <li class="flex gap-3 border-t border-warm-border pt-4 text-sm leading-relaxed text-warm-600">
+            <span class="mt-1 text-ink" aria-hidden="true">✓</span>
             <span>{madde}</span>
           </li>
         ))}
       </ul>
-      <p class="text-sm leading-relaxed text-[#ddd5ca] lg:col-start-2">
+      <p class="text-sm leading-relaxed text-warm-600 lg:col-start-2">
         Bu akış, jeneriktir; yani platformun sınırı değildir. Talebe göre yeni işlevler eklenir, çıkarılır ya da revize edilir.
       </p>
     </div>

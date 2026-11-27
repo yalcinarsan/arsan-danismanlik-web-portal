@@ -1,13 +1,13 @@
 import type { ChartConfig } from './evDataTransforms';
 
 // Koyu kahve zemin için açık tonlar. SLATE = logodaki mavinin açık hâli (mavi = veri).
-const CLAY = '#e8a07a';
-const SLATE = '#88afdd';
-const OLIVE = '#b4c48c';
-const INK = '#faf7f2';
-const STONE = '#b5a994';
+const CLAY = '#007179'; // denemede: turkuaz (öne çıkan seri)
+const SLATE = '#111111';
+const OLIVE = '#9a9a9a';
+const INK = '#2b2b2b';
+const STONE = '#6b6b6b';
 // Otomotiv İnsanı manifesto sayfasının arka planıyla aynı koyu kahve (bkz. kariyer/otomotiv-insani.astro).
-const KOYU_KAHVE = '#ddd0ba';
+const KOYU_KAHVE = '#444444';
 
 /**
  * Koyu tema öncesindeki "sıcak kağıt" paleti — açık zemin için çözülmüş hâli.

@@ -7,33 +7,33 @@ const { seo_baslik, seo_aciklama, etiket, baslik, slogan, cta_aday, cta_kurum, k
 const mailto = `mailto:${kurum_eposta}?subject=${encodeURIComponent('Otomotiv İnsanı — Kurumsal')}`;
 ---
 <BaseLayout title={seo_baslik} description={seo_aciklama} ogType="website">
-  <div class="w-full bg-[#453629] text-[#ddd0ba]">
+  <div class="w-full bg-paper text-ink">
     <div class="mx-auto max-w-2xl px-4 py-20 sm:py-24">
 
-      <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent mb-5">{etiket}</p>
-      <h1 class="font-serif text-4xl sm:text-5xl leading-[1.1] text-ink mb-6">{baslik}</h1>
-      <p class="text-lg leading-relaxed text-[#cdbfa7] mb-4">{slogan}</p>
+      <p class="text-[0.95rem] text-warm-500 mb-5">{etiket}</p>
+      <h1 class="text-4xl sm:text-5xl font-semibold leading-[1.08] tracking-[-0.035em] text-ink mb-6">{baslik}</h1>
+      <p class="text-lg leading-relaxed text-warm-600 mb-4">{slogan}</p>
 
-      <div class="prose prose-invert max-w-none mt-12
-        prose-headings:font-serif prose-headings:text-ink prose-headings:font-medium
+      <div class="prose max-w-none mt-12
+        prose-headings:text-ink prose-headings:font-semibold
         prose-h2:text-2xl prose-h2:mt-16 prose-h2:mb-5
-        prose-p:text-[17px] prose-p:leading-[1.75] prose-p:text-[#ddd0ba]
+        prose-p:text-[17px] prose-p:leading-[1.75] prose-p:text-ink
         prose-strong:text-ink prose-strong:font-medium
         prose-a:text-accent
-        prose-li:text-[17px] prose-li:leading-[1.7] prose-li:text-[#ddd0ba]
-        prose-hr:border-accent prose-hr:border-t-2 prose-hr:my-14 prose-hr:w-24 prose-hr:mx-auto
+        prose-li:text-[17px] prose-li:leading-[1.7] prose-li:text-ink
+        prose-hr:border-ink prose-hr:border-t-2 prose-hr:my-14 prose-hr:w-24 prose-hr:mx-auto
         marker:text-accent">
         <Content />
       </div>
 
-      <div class="mt-16 pt-10 border-t border-[#6a5540]">
+      <div class="mt-16 pt-10 border-t border-warm-border">
         <div class="flex flex-wrap gap-4">
           <a href="/kariyer/kayit"
-             class="inline-flex items-center rounded-md bg-accent px-6 py-3 text-paper font-medium hover:opacity-90 transition-opacity">
+             class="inline-flex items-center bg-ink px-6 py-3 text-paper font-medium hover:bg-vurgu transition-colors">
             {cta_aday}
           </a>
           <a href={mailto}
-             class="inline-flex items-center rounded-md border border-[#7c6448] px-6 py-3 text-ink font-medium hover:border-accent transition-colors">
+             class="inline-flex items-center border border-ink px-6 py-3 text-ink font-medium hover:underline transition-colors">
             {cta_kurum}
           </a>
         </div>

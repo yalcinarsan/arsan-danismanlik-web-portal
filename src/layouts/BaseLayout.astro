@@ -1,4 +1,5 @@
 ---
+import Semboller from '../components/semboller/Semboller.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 import { SITE_EPOSTA } from '../lib/site';
@@ -129,20 +130,25 @@ const orgGraph = {
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,400;1,14..32,600&display=swap"
       rel="stylesheet"
     />
     <style is:global>
       html { scrollbar-gutter: stable; }
-      h1, h2, h3, h4 { font-family: 'Fraunces', Georgia, serif; letter-spacing: -0.01em; }
-      /* Koyu tema: tarayıcının kendi form parçaları (açılır liste, tarih seçici, kaydırma çubuğu) da koyu çizilsin. */
-      input, select, textarea { color-scheme: dark; }
-      select option { background-color: #3c2f24; color: #faf7f2; }
+      /* Yalnız-yazı denemesi: tek yazı tipi Inter; başlıklar kalın ve sıkı. */
+      h1, h2, h3, h4 { font-family: Inter, -apple-system, 'Segoe UI', sans-serif; font-weight: 600; letter-spacing: -0.02em; }
+      input, select, textarea { color-scheme: light; }
+      select option { background-color: #fff; color: #111; }
+      .sembol { display: inline-block; flex: none; vertical-align: -0.17em; }
+      /* Noktalı ayraç: bölüm başları ve alt bilginin üstü. Noktalar iki kenara oturur (round). */
+      .serit { height: 4px; margin-left: -3px; margin-right: -3px;
+        background: radial-gradient(circle, #007179 1.7px, transparent 2.1px) 0 0 / 10px 4px round; }
     </style>
     <script type="application/ld+json" set:html={JSON.stringify(orgGraph)} />
     <slot name="head" />
   </head>
   <body class="min-h-screen flex flex-col bg-paper text-ink font-sans antialiased">
+    <Semboller />
     <Nav />
     <main class="flex-1 w-full">
       <slot />

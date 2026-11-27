@@ -1,0 +1,66 @@
+---
+// Dizide gezinme: vites şeması. Her topuz bir bölüm; tek numaralar üstte, çiftler altta.
+// 6 bölüm = 3 sütun (6 ileri vites), 9 bölüm = 5 sütun. Bulunulan bölüm turkuaz (yanık lamba),
+// ötekiler siyah ve o bölüme bağlantı.
+interface Bolum {
+  no: number;
+  href: string;
+  title: string;
+}
+interface Props {
+  bolumler: Bolum[];
+  guncel?: number;
+  boy?: number;
+}
+const { bolumler, guncel, boy = 1 } = Astro.props;
+
+const sutun = Math.max(1, Math.ceil(bolumler.length / 2));
+const ust = 14, alt = 70, orta = 42, adim = 48, kenar = 18;
+const genislik = kenar * 2 + adim * (sutun - 1);
+const x = (i: number) => kenar + adim * i;
+const tek = bolumler.length % 2 === 1;
+
+const yol = [
+  ...Array.from({ length: sutun }, (_, i) => `M${x(i)} ${ust} V${tek && i === sutun - 1 ? orta : alt}`),
+  sutun > 1 ? `M${x(0)} ${orta} H${x(sutun - 1)}` : `M${x(0) - 10} ${orta} H${x(0) + 10}`,
+].join(' ');
+
+const topuzlar = bolumler.map((b, i) => ({
+  ...b,
+  cx: x(Math.floor(i / 2)),
+  cy: i % 2 === 0 ? ust : alt,
+  simdi: b.no === guncel,
+  etiket: `${b.no}. bölüm: ${b.title}`,
+}));
+---
+<svg
+  class="vites"
+  width={Math.round(genislik * boy)}
+  height={Math.round(84 * boy)}
+  viewBox={`0 0 ${genislik} 84`}
+  role="img"
+  aria-label={guncel ? `Dizinin ${guncel}. bölümündesiniz` : `${bolumler.length} bölümlük dizi`}
+>
+  <path d={yol} fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+  {topuzlar.map((t) =>
+    t.simdi ? (
+      <g aria-current="page">
+        <title>{t.etiket}</title>
+        <circle cx={t.cx} cy={t.cy} r="9.5" class="fill-vurgu" />
+        <text x={t.cx} y={t.cy + 3.7} text-anchor="middle" font-size="10.5" font-weight="600" fill="#fff">{t.no}</text>
+      </g>
+    ) : (
+      <a href={t.href} aria-label={t.etiket}>
+        <title>{t.etiket}</title>
+        <circle cx={t.cx} cy={t.cy} r="7.5" fill="currentColor" />
+        <text x={t.cx} y={t.cy + 3.7} text-anchor="middle" font-size="10.5" font-weight="600" fill="#fff">{t.no}</text>
+      </a>
+    )
+  )}
+</svg>
+
+<style>
+  .vites { display: block; color: #111; font-family: Inter, sans-serif; }
+  .vites a { cursor: pointer; }
+  .vites a:hover circle, .vites a:focus-visible circle { fill: #007179; }
+</style>

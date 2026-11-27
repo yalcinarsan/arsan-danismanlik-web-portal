@@ -70,8 +70,8 @@ export interface ChartConfig {
   series: SeriesDef[];
 }
 
-const INK = '#ddd0ba';
-const GRID = '#5c4a39';
+const INK = '#333333';
+const GRID = '#e2e2e2';
 
 /** Sums `value` across the requested modes for each year within one category. */
 function sumByYear(rows: EvRow[], s: SeriesDef, category: string): Map<number, number> {

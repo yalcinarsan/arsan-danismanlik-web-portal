@@ -6,16 +6,16 @@
 // proje" olduğunu görsel olarak belli etsin diye kontrast kuruyor. "Yeni proje"
 // rozeti de bunu sözle pekiştiriyor.
 import { frontmatter as t } from '../icerik/oi-cagri.md';
+import Sembol from './semboller/Sembol.astro';
+// Yalnız-yazı denemesi: koyu kutu yerine siyah çerçeve; "Yeni proje" turkuaz rozet (ana sayfadaki "Yeni ürün" gibi).
 ---
-<aside class="rounded-2xl bg-ink px-6 py-6 sm:px-8 sm:py-7">
-  <div class="flex flex-wrap items-center gap-x-3 gap-y-2 mb-3">
-    <span class="inline-block rounded-full bg-accent px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-paper">Yeni proje</span>
-  </div>
-  <h2 class="font-serif text-xl sm:text-2xl font-semibold text-paper mb-2">{t.baslik}</h2>
-  <p class="text-sm text-sand/90 leading-relaxed mb-5 max-w-2xl">{t.metin}</p>
+<aside class="border border-ink px-6 py-6 sm:px-8 sm:py-7">
+  <span class="inline-block bg-vurgu px-2 py-0.5 text-xs font-semibold tracking-[0.02em] text-paper mb-3">Yeni proje</span>
+  <h2 class="flex items-center gap-2.5 text-xl sm:text-2xl font-semibold text-ink mb-2"><Sembol ad="direksiyon" boy="1.05em" />{t.baslik}</h2>
+  <p class="text-[0.95rem] text-ink leading-relaxed mb-5 max-w-2xl">{t.metin}</p>
   {/* min-h-[44px]: mobil dokunma hedefi (WCAG 2.2 AA). */}
   <a
     href={t.link_hedef}
-    class="inline-flex items-center min-h-[44px] rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-paper transition hover:brightness-110"
+    class="inline-flex items-center min-h-[44px] bg-ink px-5 py-2.5 text-sm font-semibold text-paper transition hover:bg-vurgu"
   >{t.link_metin} →</a>
 </aside>
