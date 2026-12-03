@@ -5,7 +5,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Sembol from '../components/semboller/Sembol.astro';
 import { getCollection } from 'astro:content';
-import { SERI_SEMBOL, SERI_AD, tarihYaz } from '../lib/semboller';
+import { SERI_SEMBOL, SERI_AD, MENU_SEMBOL, tarihYaz } from '../lib/semboller';
 import { frontmatter as oi } from '../icerik/oi-cagri.md';
 
 const kimizNeYapariz = [
@@ -112,7 +112,11 @@ const yazilar = (await getCollection('articles', (a) => a.data.durum === 'yayın
             <div class="tarih">{tarihYaz(a.data.tarih)}</div>
             <div>
               <a class="baslik" href={`/makaleler/${a.slug}`}>{a.data.title}</a>
-              <span class="seri"><Sembol ad={SERI_SEMBOL[a.data.seri]} boy="1.15em" class="mr-[0.4em] text-ink" />{SERI_AD[a.data.seri]}</span>
+              {a.data.seri ? (
+                <span class="seri"><Sembol ad={SERI_SEMBOL[a.data.seri]} boy="1.15em" class="mr-[0.4em] text-ink" />{SERI_AD[a.data.seri]}</span>
+              ) : (
+                <span class="seri"><Sembol ad={MENU_SEMBOL['/makaleler']} boy="1.15em" class="mr-[0.4em] text-ink" />Bağımsız yazı</span>
+              )}
             </div>
           </li>
         ))}

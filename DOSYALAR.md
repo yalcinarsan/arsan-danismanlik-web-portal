@@ -45,7 +45,9 @@ aynı isimli klasörde.
 | [MAKALE-GORSEL-PLANI.md](MAKALE-GORSEL-PLANI.md) | Tamamlanan kapaklar ile sıradaki makalelerin ana fikir, sahne ve altyazı haritası |
 
 Üstteki alanların anlamı: `durum: yayında` yayında demek (`taslak` yaparsan siteden kalkar),
-`seriNo` serideki sırası, `ozet` liste sayfasında ve arama sonuçlarında görünen açıklama.
+`seri` / `seriNo` yazının ait olduğu dizi ve dizideki sırası (bir diziye ait olmayan yazıda ikisi de yazılmaz;
+yazı Makaleler sayfasında "Bağımsız yazılar" kutusunda, ana sayfada "Bağımsız yazı" etiketiyle çıkar),
+`ozet` liste sayfasında ve arama sonuçlarında görünen açıklama.
 `kapakGorseli` isteğe bağlıdır; kullanıldığında masaüstü, mobil ve paylaşım görselleri, nesnel `alt`
 betimi ve kısa editoryal altyazı birlikte yazılır. Onaylanan kapak ayrıca Yazma Projeleri vault’undaki özgün nota eklenir.
 

@@ -9,8 +9,9 @@ const articles = defineCollection({
     url: z.string().url().optional(),
     dil: z.enum(['tr', 'en']),
     kategori: z.string(),
-    seri: z.enum(['otomotivde-elektrifikasyon', 'beyond-the-balance-sheet', 'strateji-nasil-kurulur']),
-    seriNo: z.number().int().min(1),
+    // Bir diziye ait olmayan (bağımsız) yazılarda seri ve seriNo boş bırakılır.
+    seri: z.enum(['otomotivde-elektrifikasyon', 'beyond-the-balance-sheet', 'strateji-nasil-kurulur']).optional(),
+    seriNo: z.number().int().min(1).optional(),
     seriBaslik: z.string().optional(),
     durum: z.enum(['taslak', 'yayında', 'arşiv']).default('taslak'),
     ozet: z.string().optional(),

@@ -25,7 +25,7 @@ import { getCollection } from 'astro:content';
 const SERI = 'otomotivde-elektrifikasyon';
 
 const makaleler = (await getCollection('articles', (e) => e.data.seri === SERI && e.data.durum === 'yayında'))
-  .sort((a, b) => a.data.seriNo - b.data.seriNo);
+  .sort((a, b) => (a.data.seriNo ?? 0) - (b.data.seriNo ?? 0));
 
 // Her makalede "## Kaynaklar ve Referanslar" var. Tek sayfada birleşince
 // altısı da aynı id'yi (#kaynaklar-ve-referanslar) üretiyor ve içindekiler'deki
@@ -40,7 +40,7 @@ const bolumler = await Promise.all(
     const { Content, headings } = await m.render();
     return {
       slug: m.slug,
-      no: m.data.seriNo,
+      no: m.data.seriNo ?? 0,
       baslik: m.data.title,
       seriBaslik: m.data.seriBaslik,
       ozet: m.data.ozet,

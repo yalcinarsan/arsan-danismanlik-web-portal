@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import OtomotivInsaniCagri from '../../components/OtomotivInsaniCagri.astro';
 import { getCollection } from 'astro:content';
 import Sembol from '../../components/semboller/Sembol.astro';
-import { SERI_SEMBOL } from '../../lib/semboller';
+import { SERI_SEMBOL, MENU_SEMBOL } from '../../lib/semboller';
 
 const all = await getCollection('articles', (e) => e.data.durum === 'yayında');
 
@@ -48,7 +48,7 @@ const seriler = SIRA
   .map((key) => {
     const bolumler = all
       .filter((a) => a.data.seri === key)
-      .sort((a, b) => a.data.seriNo - b.data.seriNo);
+      .sort((a, b) => (a.data.seriNo ?? 0) - (b.data.seriNo ?? 0));
     const ilk = bolumler[0];
     const son = bolumler[bolumler.length - 1];
     const tarihAralik =
@@ -64,9 +64,21 @@ const seriler = SIRA
       kapak: ilk?.data.kapakGorseli?.src,
       tarihAralik,
       ilkSlug: ilk?.slug,
-      chips: bolumler.map((a) => ({ no: a.data.seriNo, slug: a.slug, title: a.data.title, aciklama: kisaOzet(a.data.ozet) })),
+      chips: bolumler.map((a) => ({ no: a.data.seriNo ?? 0, slug: a.slug, title: a.data.title, aciklama: kisaOzet(a.data.ozet) })),
     };
   });
+
+// Bir diziye ait olmayan yazılar (yeni->eski). Ana sütunda kendi kutusunda listelenir.
+const TEK_ETIKET = 'Bağımsız yazı';
+const tekYazilar = all
+  .filter((a) => !a.data.seri)
+  .sort((a, b) => b.data.tarih.getTime() - a.data.tarih.getTime())
+  .map((a) => ({
+    slug: a.slug,
+    title: a.data.title,
+    ozet: a.data.ozet,
+    tarihStr: `${a.data.tarih.getDate()} ${AYLAR[a.data.tarih.getMonth()]} ${a.data.tarih.getFullYear()}`,
+  }));
 
 // Tüm makaleler tarihe göre (yeni->eski). İlk TUMU_ADET tanesi "Tümü" görünümünde;
 // gerisi gizli ama bir seri filtrelenince o serinin tamamı görünür.
@@ -76,8 +88,8 @@ const sonYayinlananlar = [...all]
   .map((a, i) => ({
     slug: a.slug,
     title: a.data.title,
-    seriKey: a.data.seri,
-    seri: seriMeta[a.data.seri]?.label ?? a.data.seri,
+    seriKey: a.data.seri ?? 'tek',
+    seri: a.data.seri ? seriMeta[a.data.seri]?.label ?? a.data.seri : TEK_ETIKET,
     tarihStr: `${a.data.tarih.getDate()} ${AYLAR[a.data.tarih.getMonth()]} ${a.data.tarih.getFullYear()}`,
     aciklama: kisaOzet(a.data.ozet),
     fazla: i >= TUMU_ADET,
@@ -94,6 +106,23 @@ const sonYayinlananlar = [...all]
 
     <div class="mt-10 lg:grid lg:grid-cols-4 lg:gap-12">
       <div class="lg:col-span-3 space-y-8">
+      {tekYazilar.length > 0 && (
+        <article class="border border-warm-border bg-kart">
+          <div class="p-6 sm:p-7">
+            <p class="text-[0.8rem] font-medium text-warm-500 mb-2">Bir diziye bağlı olmayan yazılar · {tekYazilar.length} yazı</p>
+            <h2 class="flex items-center gap-3 text-2xl sm:text-[26px] font-semibold text-ink leading-tight"><Sembol ad={MENU_SEMBOL['/makaleler']} boy="1.15em" />Bağımsız yazılar</h2>
+            <ul class="mt-5 space-y-6">
+              {tekYazilar.map((a) => (
+                <li>
+                  <a href={`/makaleler/${a.slug}/`} class="text-lg sm:text-xl font-semibold text-ink leading-snug underline-offset-[0.2em] hover:underline hover:text-vurgu">{a.title}</a>
+                  <span class="block text-sm text-warm-500 mt-1">{a.tarihStr}</span>
+                  {a.ozet && <p class="text-warm-600 leading-relaxed max-w-2xl mt-2">{a.ozet}</p>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </article>
+      )}
       {seriler.map((s) => (
         <article class="overflow-hidden border border-warm-border bg-kart">
           {s.kapak && (
@@ -143,6 +172,7 @@ const sonYayinlananlar = [...all]
             {seriler.map((s) => (
               <button type="button" class="f-pill" data-filtre={s.key}>{s.label}</button>
             ))}
+            {tekYazilar.length > 0 && <button type="button" class="f-pill" data-filtre="tek">Bağımsız</button>}
           </div>
           <ul class="space-y-4">
             {sonYayinlananlar.map((a) => (

@@ -8,18 +8,27 @@ const seriBaslik: Record<string, string> = {
   'otomotivde-elektrifikasyon': 'Otomotivde Elektrifikasyon: 100 Yılda Bir Gelen Değişimin Anatomisi',
   'beyond-the-balance-sheet': 'Bilançonun Ötesinde: Bir Şirketi Anlamak',
   'strateji-nasil-kurulur': 'Strateji Nasıl Kurulur: Bayi, Distribütör ve Üretici Gözünden',
+  tek: 'Bağımsız yazılar',
 };
 
 export const GET: APIRoute = async () => {
   const articles = (await getCollection('articles', (e) => e.data.durum === 'yayında')).sort(
-    (a, b) => a.data.seriNo - b.data.seriNo
+    (a, b) => (a.data.seriNo ?? 0) - (b.data.seriNo ?? 0)
   );
 
   const bySeri = new Map<string, typeof articles>();
   for (const a of articles) {
-    const list = bySeri.get(a.data.seri) ?? [];
+    // Bir diziye ait olmayan yazılar 'tek' grubunda toplanır.
+    const key = a.data.seri ?? 'tek';
+    const list = bySeri.get(key) ?? [];
     list.push(a);
-    bySeri.set(a.data.seri, list);
+    bySeri.set(key, list);
+  }
+  // Bağımsız yazılar dizilerin ardından gelsin.
+  const tek = bySeri.get('tek');
+  if (tek) {
+    bySeri.delete('tek');
+    bySeri.set('tek', tek);
   }
 
   const out: string[] = [];
