@@ -152,6 +152,30 @@ Bu harita, makalelerin kapaklarını birbirinin tekrarı olmadan üretmek için 
 
 **Durum:** Görsel ve altyazı onaylandı; web ve Obsidian'a yerleştirildi — 28 Eylül 2026.
 
+## Bağımsız yazı
+
+### Elektrikli otomobil üretmek neden artık yeterli değil?
+
+**Ana fikir:** Geleneksel yaklaşımda otomobilin geliştirilmesi fabrika kapısında biter; yeni rekabette otomobil müşterinin elindeyken, yolda da geliştirilmeye devam eder.
+
+**Sahne:** Soldan sağa zaman gibi okunan tek panorama. Solda köklü bir fabrikanın hat sonu: biten bir otomobil kapıdan çıkıyor, hattaki mühendisler arkalarını dönüp bir sonraki modelin çizimlerine yöneliyor. Ortada aynı otomobiller gündelik hayatta: bir evin önünde şarjda, otoyol kenarındaki hızlı şarj istasyonunda. Sağda yola bakan camlı küçük bir mühendislik stüdyosu: ekip, yoldaki otomobillerin kullanımından öğrenerek çalışmaya devam ediyor. Petrol yeşili yalnız doğal odaklarda: şarj kabloları ve ışıkları, stüdyodaki ekranlar. Marka işareti, yazı, sinyal dalgası ve yapay bağlantı çizgisi yok. "Otomotivde Neler Oluyor?" kapağındaki fabrika–fabrika karşılaştırması tekrar edilmez.
+
+**Altyazı:** Yeni rekabette önemli olan yalnızca iyi bir otomobil üretmek değil, onu yolda da geliştirmeye devam edebilmek.
+
+**ChatGPT'ye verilecek metin** (yanına referans olarak `otomotivde-neler-oluyor/00-karakalem-neler-oluyor-v2.png` ve `otomotiv-bayisi-nasil-para-kazanir/00-karakalem-bayi-kazanc-donguleri-v1.png` eklenir):
+
+> Ekteki iki görsel, makale kapaklarımızın görsel dili. Aynı elden çıkmış gibi duracak yeni bir kapak istiyorum.
+>
+> Biçim: sıcak kırık beyaz kâğıt üzerinde ayrıntılı grafit karakalem; 2:1 yatay, tek ve kesintisiz panorama. Petrol yeşili yalnızca birkaç anlamlı noktada kullanılsın. Görselde hiçbir yazı, rakam, etiket ve marka logosu olmasın.
+>
+> Fikir: Geleneksel yaklaşımda otomobilin geliştirilmesi fabrika kapısında biter; yeni rekabette otomobil müşterinin elindeyken de geliştirilmeye devam eder.
+>
+> Sahne (soldan sağa zaman gibi okunsun): Solda köklü bir otomobil fabrikasının üretim hattının sonu; biten bir elektrikli otomobil büyük kapıdan dışarı çıkıyor, hattaki mühendisler arkalarını dönmüş, bir sonraki modelin çizimlerine yönelmiş. Ortada aynı model otomobiller gündelik hayatta: biri bir evin önünde şarjda, biri otoyol kenarındaki hızlı şarj istasyonunda. Sağda yola bakan, camlı küçük bir mühendislik stüdyosu; içindeki ekip yoldaki otomobillere bakarak çalışmaya devam ediyor, ekranlarında yalnızca yazısız araç çizimleri ve harita benzeri görüntüler var. Petrol yeşili yalnızca şarj kablolarında, şarj ışıklarında ve stüdyodaki ekranlarda.
+>
+> Kaçın: kutulara bölünmüş infografik düzen; Wi-Fi ya da sinyal dalgası simgeleri; havada uzanan yapay bağlantı çizgileri; ekranlarda okunur yazı; bozuk ya da uydurma marka işaretleri; anlamsız tekrar eden araç ve kişiler. Kablolar şarj soketine doğru bağlansın.
+
+**Durum:** Onaylandı ve makaleye eklendi (3 Aralık 2026). Sahne: "Sahne uygun"; görsel ve altyazı: "Yalnız yerleştir" (Yalçın). Dosya: `elektrikli-otomobil-uretmek-neden-artik-yeterli-degil/00-karakalem-yolda-gelisen-otomobil-v1.png`, ChatGPT ilk denemesi, düzeltme turu yapılmadı. Yalçın'ın notu: "çok birbirine benzer oldu görsellerimiz. Hem iyi (tutarlı) hem kötü: tekdüze bir görünüm var. Yine de revize etmek için yeterli neden göremiyorum." Rehbere sahne çeşitliliği kuralı önerildi, eklenmedi ("Yalnız yerleştir").
+
 ## Uygulama sırası
 
 1. Onaylanan altı otomotiv kapağının web, vault ve GitHub eşleştirmesi tamamlanır.

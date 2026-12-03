@@ -7,6 +7,12 @@ dil: tr
 kategori: otomotiv-elektrifikasyon
 durum: yayında
 ozet: 'Ford''un Köln fabrikasını kapatma örneği üzerinden, otomotivde “neler oluyor?” denemesi.'
+kapakGorseli:
+  src: "/images/articles/elektrikli-otomobil-uretmek-neden-artik-yeterli-degil/00-karakalem-yolda-gelisen-otomobil-v1.webp"
+  srcMobil: "/images/articles/elektrikli-otomobil-uretmek-neden-artik-yeterli-degil/00-karakalem-yolda-gelisen-otomobil-v1-mobile.webp"
+  paylasim: "/images/articles/elektrikli-otomobil-uretmek-neden-artik-yeterli-degil/00-karakalem-yolda-gelisen-otomobil-v1-og.jpg"
+  alt: "Karakalem panoramada solda fabrika kapısından çıkan elektrikli otomobil ve önünde yeni model çizimleri üzerinde çalışan mühendisler; ortada biri ev önünde, biri yol kenarındaki hızlı şarj istasyonunda şarj olan otomobiller; sağda camlı bir stüdyoda ekranlardan yoldaki otomobilleri izleyen bir ekip."
+  altyazi: "Yeni rekabette önemli olan yalnızca iyi bir otomobil üretmek değil, onu yolda da geliştirmeye devam edebilmek."
 ---
 
 ***Ford'un Köln fabrikasını kapatma örneği üzerinden, otomotivde "neler oluyor?" denemesi.***
