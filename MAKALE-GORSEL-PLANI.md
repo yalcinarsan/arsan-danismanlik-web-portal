@@ -170,7 +170,7 @@ Bu harita, makalelerin kapaklarını birbirinin tekrarı olmadan üretmek için 
 
 **Yeni sahne:** Önden üç çeyrek açıyla iki katlı araç taşıyıcı tır; kayışlarla sabitlenmiş sekiz otomobil, alt kattaki biri petrol yeşili. Distribütörün işi taşımak ve dağıtmak; altyazıdaki "risk taşır" görselde karşılık buluyor. Kâğıt tonu eşitlendi.
 
-**Altyazı:** Limandaki her araç bir risk taşır: Distribütörün kârını kaç araç getirdiği değil, bu riskleri hangi şartlarla taşıdığı belirler. (Görselde artık liman olmadığı için "Limandaki" yerine "Yoldaki" önerildi; Yalçın'ın cevabı bekleniyor.)
+**Altyazı:** Yoldaki her araç bir risk taşır: Distribütörün kârını kaç araç getirdiği değil, bu riskleri hangi şartlarla taşıdığı belirler. (Eskiden "Limandaki"; görselde artık liman olmadığı için değiştirildi, Yalçın'ın onayıyla.)
 
 **Durum:** Onaylandı ve yerleştirildi (7 Aralık 2026). Dosya: `otomotiv-distributoru-nasil-para-kazanir/00-karakalem-arac-tasiyici-v1.png`; vault: `strateji-02-00-karakalem-arac-tasiyici-v1.png`. Eski kapak (`00-karakalem-distributor-riskleri-v1`, vault'ta `otomotiv distribütörü nasıl para kazanır.png`) Yalçın'ın onayıyla kaldırıldı.
 

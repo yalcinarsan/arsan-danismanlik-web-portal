@@ -14,7 +14,7 @@ kapakGorseli:
   srcMobil: "/images/articles/otomotiv-distributoru-nasil-para-kazanir/00-karakalem-arac-tasiyici-v1-mobile.webp"
   paylasim: "/images/articles/otomotiv-distributoru-nasil-para-kazanir/00-karakalem-arac-tasiyici-v1-og.jpg"
   alt: "Kırık beyaz kâğıt üzerinde karakalem: Önden üç çeyrek açıyla görülen iki katlı bir araç taşıyıcı tır. Üst ve alt katta kayışlarla sabitlenmiş sekiz otomobil var; alt kattaki biri petrol yeşili, diğerleri grafit."
-  altyazi: "Limandaki her araç bir risk taşır: Distribütörün kârını kaç araç getirdiği değil, bu riskleri hangi şartlarla taşıdığı belirler."
+  altyazi: "Yoldaki her araç bir risk taşır: Distribütörün kârını kaç araç getirdiği değil, bu riskleri hangi şartlarla taşıdığı belirler."
 ---
 
 Sektörel strateji dizimizin ilki olan <a href="/makaleler/strateji-nasil-kurulur-01-otomotiv-bayisi-nasil-para-kazanir/" target="_blank" rel="noopener">Bayi yazısını</a> bir soruyla bitirmiştik: **Araç stoğunu neden ben taşıyorum?** Bu sorunun cevabı tek başına bayide değil. Bayinin stok olarak gördüğü otomobil, sektörün değer zinciri üzerinde, bir halka yukarıda başka bir paydaşı (distribütörü) etkileyen hesabın parçası. Bu yazıda o paydaşa, yani distribütöre ve ona özgü dinamik ve finansal tablolara bakıyoruz.
