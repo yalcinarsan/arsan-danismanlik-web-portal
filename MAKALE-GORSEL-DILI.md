@@ -81,5 +81,6 @@ Onaylanan görsel, Yazma Projeleri vault’unda `attachments/` klasörüne kopya
 - **Türkiye’nin Yolu:** Kamu altyapısı, sanayi ve tüketicinin ortak bir bölgesel hareketlilik koridorunda birleşmesi.
 
 - **Otomotiv Bayisi Nasıl Para Kazanır?:** Düzenli araç stoğu, teslimat ve servisi tek panoramada gören yöneticilerin sınırlı sermayeyi faaliyetler arasında ayırma kararı.
+- **Otomotiv Üreticisi Nasıl Para Kazanır?:** Dört askısı dolu, sekizi boş bir montaj hattı; sahneyi tek nesneye indiren ilk sade kapak (insan ve arka plan yok, bol boş kâğıt).
 
 Bu örnekler sonraki üretimler için ton ve yaklaşım referansıdır; yeni görseller bunların kopyası olmak zorunda değildir.

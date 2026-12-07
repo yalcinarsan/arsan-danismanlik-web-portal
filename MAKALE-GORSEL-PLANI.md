@@ -152,6 +152,30 @@ Bu harita, makalelerin kapaklarını birbirinin tekrarı olmadan üretmek için 
 
 **Durum:** Görsel ve altyazı onaylandı; web ve Obsidian'a yerleştirildi — 28 Eylül 2026.
 
+## Strateji Nasıl Kurulur — 3. bölüm
+
+### Otomotiv Üreticisi Nasıl Para Kazanır?
+
+**Ana fikir:** Dolu fabrika her dönemde (boşa göre) daha çok kazanır; ne kadar doluluğun yeterli olduğunu ise içinden geçilen dönemin koşulları belirler.
+
+**Yaklaşım değişikliği (7 Aralık 2026):** İlk taslak, dizinin önceki kapaklarının kalıbını izliyordu (montaj holü panoraması, önde platformda yöneticiler). Yalçın, kapakların tekdüzeleştiğini, çok öğe taşıdığını ve okurun tarif edilen senaryoyu doğru yorumladığından kuşkulu olduğunu söyledi; daha sade bir yaklaşım istedi. Uygulanan yaklaşım "aynı el, tek nesne": kâğıt, grafit çizgi, tek petrol yeşili dokunuş ve 2:1 oran korunur; sahne tek bir nesneye iner, çevresi boş kâğıt kalır, insan ve arka plan yoktur. Ölçüt: altyazıyı görmeden bakan biri ana fikri tek cümleyle söyleyebilmeli, telefonda da (yaklaşık 343×171 piksel). Bu yaklaşımın rehbere genel kural olarak girmesi ve dizinin ilk iki kapağının bu dille yeniden yapılması karara bağlanmadı (öneriler: bayi için araç anahtarlarıyla dolu pano, distribütör için limanda vinçte asılı tek otomobil).
+
+**Sahne:** Montaj hattının tavan konveyörü, yandan ve göz hizasından. Soldaki dört askıda kapısız gövdeler, sonuncusu petrol yeşili; sonraki sekiz askı boş ve hat sağda boş kâğıda karışarak uzaklaşıyor. Hattın üçte biri dolu (Tofaş'ın 2025 doluluğu %33; rastlantı, ama yazıyla örtüşüyor).
+
+**Altyazı:** Boş askılar da gider yazar: Üreticinin kârını fabrikasının ne kadarını doldurduğu, ne kadarının yeterli olduğunu ise dönemin koşulları belirler.
+
+**ChatGPT'ye verilen metin** (referans görsel eklenmedi; eski kapaklar yoğunluğu geri getirir):
+
+> Bir makale kapağı istiyorum. Biçim: sıcak kırık beyaz kâğıt üzerinde ince, ayrıntılı grafit karakalem; 2:1 yatay. Görselin büyük kısmı boş kâğıt olarak kalsın. Hiçbir yazı, rakam, logo yok. İnsan ve arka plan sahnesi yok.
+>
+> Konu: Bir otomobil montaj hattının tavan konveyörü, yandan ve göz hizasından. Soldaki ilk dört-beş askıda otomobil gövdeleri asılı; sonraki askıların hepsi boş ve hat sağa doğru boş kâğıda karışarak uzayıp gidiyor. Petrol yeşili yalnızca tek yerde: dolu askıların en sonundaki gövde. Geri kalan her şey grafit.
+>
+> Kaçın: fabrika holü, robotlar, çalışanlar, ok, grafik, gösterge; aynı fikri tekrar eden ek nesneler. Askılar ve ray gerçek bir konveyördeki gibi bağlı olsun.
+
+**İşlem:** ChatGPT ilk denemesi, düzeltme turu yapılmadı. Kâğıt tonu önceki kapaklara eşitlendi (zemin ortalaması 248/230/205 → 235/224/206 RGB; çizgiler ve yeşil korunarak kanal çarpanıyla).
+
+**Durum:** Onaylandı ve makaleye eklendi (7 Aralık 2026; "ton eşitlensin, altyazı kalsın, yerleştir"). Dosya: `otomotiv-ureticisi-nasil-para-kazanir/00-karakalem-fabrika-dolulugu-v1.png`; vault: `strateji-03-00-karakalem-fabrika-dolulugu-v1.png`.
+
 ## Bağımsız yazı
 
 ### Elektrikli otomobil üretmek neden artık yeterli değil?

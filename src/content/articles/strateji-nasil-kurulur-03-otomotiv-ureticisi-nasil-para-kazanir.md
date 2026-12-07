@@ -9,6 +9,12 @@ seriNo: 3
 seriBaslik: "Üreticinin zarar sınırı"
 durum: yayında
 ozet: "Strateji Nasıl Kurulur serisinin üçüncü bölümü: Bir otomotiv üreticisi bugün nasıl para kazanır? Dolu fabrika kazanır, ama ne kadar doluluğun yeterli olduğunu dönem belirler; Ford Otosan ve Tofaş'ta zarar sınırının yükselişi; sınırı yükselten fiyat normalleşmesi ile kur ve enflasyon farkı; Avrupa'da fazla kapasite ve Volkswagen; fabrikayı model ömrü boyunca doldurmak ve başka markalar için üretim; üretim planının neden katı olduğu."
+kapakGorseli:
+  src: "/images/articles/otomotiv-ureticisi-nasil-para-kazanir/00-karakalem-fabrika-dolulugu-v1.webp"
+  srcMobil: "/images/articles/otomotiv-ureticisi-nasil-para-kazanir/00-karakalem-fabrika-dolulugu-v1-mobile.webp"
+  paylasim: "/images/articles/otomotiv-ureticisi-nasil-para-kazanir/00-karakalem-fabrika-dolulugu-v1-og.jpg"
+  alt: "Kırık beyaz kâğıt üzerinde karakalem: Soldan sağa uzanan bir montaj hattının tavan rayı. İlk dört askıda kapısız otomobil gövdeleri asılı, dördüncüsü petrol yeşili; sonraki sekiz askı boş ve hat sağda uzaklaşarak siliniyor."
+  altyazi: "Boş askılar da gider yazar: Üreticinin kârını fabrikasının ne kadarını doldurduğu, ne kadarının yeterli olduğunu ise dönemin koşulları belirler."
 ---
 
 <a href="/makaleler/strateji-nasil-kurulur-02-otomotiv-distributoru-nasil-para-kazanir/" target="_blank" rel="noopener">Distribütör nasıl para kazanır yazısını</a> üreticiye yönelttiğimiz sorularla bitirmiştik: Üretim planı neden bu kadar katı? Kapasite riskini kim taşıyor? Bu soruların cevabı fabrikanın, yani üreticinin hesabında. Otomotiv sektörüne ait paydaşları stratejik açıdan incelediğimiz yazı dizimizin üçüncüsünde, sektörümüzün gelir zincirinin en üstüne, üreticiye bakıyoruz.
