@@ -1,6 +1,6 @@
 # Makale Kapak Görseli Planı
 
-**Durum:** Otomotiv ve Şirket Analizi kapakları tamamlandı; Strateji Nasıl Kurulur serisinin ilk kapağı onaylanarak yerleştirildi — 28 Eylül 2026
+**Durum:** Otomotiv ve Şirket Analizi kapakları tamamlandı. Strateji Nasıl Kurulur serisinin üç kapağı sade yaklaşımla (tek nesne, sayılabilir düzen, tek yeşil araç) yapılıp yerleştirildi — 7 Aralık 2026
 
 **Referans:** [MAKALE-GORSEL-DILI.md](MAKALE-GORSEL-DILI.md)
 
@@ -151,6 +151,30 @@ Bu harita, makalelerin kapaklarını birbirinin tekrarı olmadan üretmek için 
 **Altyazı:** Bayinin stratejisi, sınırlı sermayeyi hangi araçlara, hangi hizmetlere ve ne kadar süreyle bağlayacağını seçmekle başlar.
 
 **Durum:** Görsel ve altyazı onaylandı; web ve Obsidian'a yerleştirildi — 28 Eylül 2026.
+
+**Revizyon (7 Aralık 2026):** Kapak, 3. bölümle başlayan sade yaklaşıma göre yeniden yapıldı (gerekçe 3. bölüm kaydında). İlk deneme (stok sahasında üstünde kuru yapraklar birikmiş tek yeşil otomobil) olmadı: araç baştan sona yeşil olunca renkli bir araç ilanına döndü, "terk edilmiş araba" diye okundu, tek araç stok sayılmadı, gerçek bir modele benzedi. İkinci deneme onaylandı.
+
+**Yeni sahne:** Kuşbakışı stok sahası; üç sıra, on birer park yeri, biri dışında hepsinde grafit otomobil. Orta sıranın sonundaki boş yerden çıkan tek petrol yeşili otomobil boş kâğıda doğru ilerliyor. Okunan: çok araç bekliyor, yalnız biri satılıp paraya dönüyor. ChatGPT boşluğu sondan ikinci hücreye koymuştu (yeşil araç park etmiş aracın içinden çıkmış gibi duruyordu); son iki hücrenin içeriği yer değiştirildi. Kâğıt tonu eşitlendi.
+
+**Altyazı:** Değişmedi.
+
+**Durum:** Onaylandı ve yerleştirildi (7 Aralık 2026; "yerleştir"). Dosya: `otomotiv-bayisi-nasil-para-kazanir/00-karakalem-stok-sahasi-v1.png`; vault: `strateji-01-00-karakalem-stok-sahasi-v1.png`. Eski kapak (`00-karakalem-bayi-kazanc-donguleri-v1`) Yalçın'ın onayıyla depodan ve vault'tan kaldırıldı.
+
+## Strateji Nasıl Kurulur — 2. bölüm
+
+### Otomotiv Distribütörü Nasıl Para Kazanır?
+
+**İlk kapak (23 Ekim 2026):** Limanda gemiden inen araçlar, stok sahası ve araç taşıyıcı tır; önde masa başında üç yönetici. Plan kaydı o tarihte bu dosyaya yazılmamıştı.
+
+**Revizyon (7 Aralık 2026):** Sade yaklaşıma göre yeniden yapıldı. İlk deneme (vinç halatında havada asılı tek yeşil otomobil) olmadı: "yükleme" diye okundu, risk okunmadı; araç baştan sona yeşil, önde amblem benzeri işaret. İkinci deneme onaylandı.
+
+**Yeni sahne:** Önden üç çeyrek açıyla iki katlı araç taşıyıcı tır; kayışlarla sabitlenmiş sekiz otomobil, alt kattaki biri petrol yeşili. Distribütörün işi taşımak ve dağıtmak; altyazıdaki "risk taşır" görselde karşılık buluyor. Kâğıt tonu eşitlendi.
+
+**Altyazı:** Limandaki her araç bir risk taşır: Distribütörün kârını kaç araç getirdiği değil, bu riskleri hangi şartlarla taşıdığı belirler. (Görselde artık liman olmadığı için "Limandaki" yerine "Yoldaki" önerildi; Yalçın'ın cevabı bekleniyor.)
+
+**Durum:** Onaylandı ve yerleştirildi (7 Aralık 2026). Dosya: `otomotiv-distributoru-nasil-para-kazanir/00-karakalem-arac-tasiyici-v1.png`; vault: `strateji-02-00-karakalem-arac-tasiyici-v1.png`. Eski kapak (`00-karakalem-distributor-riskleri-v1`, vault'ta `otomotiv distribütörü nasıl para kazanır.png`) Yalçın'ın onayıyla kaldırıldı.
+
+**ChatGPT'ye verilen metinler (ikinci deneme):** Referans olarak yalnız üretici kapağı eklendi. Ortak kurallar: aynı kâğıt, ince grafit çizgi, soluk petrol yeşili; 2:1, büyük kısmı boş kâğıt; yazı, plaka, logo, amblem, insan yok; konu orta yatay bantta; araçlar gerçek bir marka ya da modele benzemesin. Bayi: kuşbakışı dolu stok sahası, tek yeşil araç ızgaradan çıkıyor, arkasında boş kalan tek park yeri. Distribütör: iki katlı, sekiz araçlı taşıyıcı tır, önden üç çeyrek, biri yeşil; liman, gemi, vinç yok.
 
 ## Strateji Nasıl Kurulur — 3. bölüm
 

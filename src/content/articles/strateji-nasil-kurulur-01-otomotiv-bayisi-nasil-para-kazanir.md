@@ -10,10 +10,10 @@ seriBaslik: "Bayinin kazanç döngüleri"
 durum: yayında
 ozet: "Strateji Nasıl Kurulur serisinin ilk bölümü: Bir otomotiv bayisi bugün nasıl para kazanır? Araç, müşteri ve sermaye döngüleri; 2021–2023'ten bugüne tersine dönen koşullar; aynı marjın faiz ve stokta kalma süresine göre nasıl eridiği (başabaş günü formülü); bir perakende grubu ile bir distribütör grubunun halka açık tablolarında aynı baskı; 'araç stoğunu neden ben taşıyorum?' sorusu; riskin zincirde yer değiştirmesi; 2026 koşullarında yedi tercih ve bir bayi modeli."
 kapakGorseli:
-  src: "/images/articles/otomotiv-bayisi-nasil-para-kazanir/00-karakalem-bayi-kazanc-donguleri-v1.webp"
-  srcMobil: "/images/articles/otomotiv-bayisi-nasil-para-kazanir/00-karakalem-bayi-kazanc-donguleri-v1-mobile.webp"
-  paylasim: "/images/articles/otomotiv-bayisi-nasil-para-kazanir/00-karakalem-bayi-kazanc-donguleri-v1-og.jpg"
-  alt: "Bir otomotiv bayisinin solda düzenli park sıralarındaki araç stoğunu, ortada müşteriye araç teslimini ve sağda servis atölyesini gösteren karakalem panorama; ön planda iki yönetici stok listesi ve servis planı üzerinde çalışıyor."
+  src: "/images/articles/otomotiv-bayisi-nasil-para-kazanir/00-karakalem-stok-sahasi-v1.webp"
+  srcMobil: "/images/articles/otomotiv-bayisi-nasil-para-kazanir/00-karakalem-stok-sahasi-v1-mobile.webp"
+  paylasim: "/images/articles/otomotiv-bayisi-nasil-para-kazanir/00-karakalem-stok-sahasi-v1-og.jpg"
+  alt: "Kırık beyaz kâğıt üzerinde karakalem: Kuşbakışı bir stok sahası. Üç sıra, on birer park yeri; biri dışında hepsinde grafit çizilmiş otomobiller bekliyor. Orta sıranın sonundaki boş yerden çıkan tek petrol yeşili otomobil sağa, boş kâğıda doğru ilerliyor."
   altyazi: "Bayinin stratejisi, sınırlı sermayeyi hangi araçlara, hangi hizmetlere ve ne kadar süreyle bağlayacağını seçmekle başlar."
 ---
 

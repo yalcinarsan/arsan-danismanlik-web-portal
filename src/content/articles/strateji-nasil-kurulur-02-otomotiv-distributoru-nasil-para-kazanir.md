@@ -10,10 +10,10 @@ seriBaslik: "Distribütörün taşıdığı riskler"
 durum: yayında
 ozet: "Strateji Nasıl Kurulur serisinin ikinci bölümü: Bir otomotiv distribütörü bugün nasıl para kazanır? Rekor satışla eriyen kâr; kıtlık yıllarının ek kârı ve normale dönen marj; brüt marjdaki bir puanın faaliyet kârındaki ağırlığının üç katına çıkması; yılda bir kurulan pazarlık masası; distribütörün taşıdığı adet, stok ve kur riskleri; bayi ile distribütör arasında riskin dağılımı ve 2026 koşullarında yedi tercih."
 kapakGorseli:
-  src: "/images/articles/otomotiv-distributoru-nasil-para-kazanir/00-karakalem-distributor-riskleri-v1.webp"
-  srcMobil: "/images/articles/otomotiv-distributoru-nasil-para-kazanir/00-karakalem-distributor-riskleri-v1-mobile.webp"
-  paylasim: "/images/articles/otomotiv-distributoru-nasil-para-kazanir/00-karakalem-distributor-riskleri-v1-og.jpg"
-  alt: "Limanda araç taşıyan bir gemiden inen otomobilleri, düzenli sıralarla bekleyen stok sahasını ve araç taşıyıcı bir tırı gösteren karakalem panorama; ön planda üç yönetici masada tablolar ve planlar üzerinde çalışıyor."
+  src: "/images/articles/otomotiv-distributoru-nasil-para-kazanir/00-karakalem-arac-tasiyici-v1.webp"
+  srcMobil: "/images/articles/otomotiv-distributoru-nasil-para-kazanir/00-karakalem-arac-tasiyici-v1-mobile.webp"
+  paylasim: "/images/articles/otomotiv-distributoru-nasil-para-kazanir/00-karakalem-arac-tasiyici-v1-og.jpg"
+  alt: "Kırık beyaz kâğıt üzerinde karakalem: Önden üç çeyrek açıyla görülen iki katlı bir araç taşıyıcı tır. Üst ve alt katta kayışlarla sabitlenmiş sekiz otomobil var; alt kattaki biri petrol yeşili, diğerleri grafit."
   altyazi: "Limandaki her araç bir risk taşır: Distribütörün kârını kaç araç getirdiği değil, bu riskleri hangi şartlarla taşıdığı belirler."
 ---
 
