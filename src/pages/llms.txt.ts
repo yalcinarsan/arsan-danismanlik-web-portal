@@ -72,6 +72,9 @@ export const GET: APIRoute = async () => {
     `- [Elektrifikasyon Çalıştayı](${BASE}/hizmetlerimiz/elektrifikasyon-calistayi): Elektrikliye geçişi kurumsal ölçekte planlama çözümü — atölye formatında.`
   );
   out.push(
+    `- [Kurumsal Yapay Zeka Eğitimi](${BASE}/hizmetlerimiz/kurumsal-yapay-zeka-egitimi): Her sektörden kurumlar için yapay zeka (AI) eğitimi: abonelik, kurulum ve kullanım kuralları, departmanlara özel yapay zeka asistanları, raporlama, sektörel analiz ve karar desteği. Süresi kuruma özel tasarlanır.`
+  );
+  out.push(
     `- [Vizyon & Misyon Yaratma Seansı](${BASE}/hizmetlerimiz/vizyon-misyon-yaratma-seansi): Temel amaç, temel değerler ve büyük hedef bileşimiyle kurumsal vizyon yaratma çalıştayı.`
   );
   out.push('');
