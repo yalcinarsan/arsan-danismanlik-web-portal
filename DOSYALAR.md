@@ -67,7 +67,7 @@ kod işaretlerine (`<p class="...">` gibi) dokunmamak gerekir — emin değilsen
 | [src/pages/kariyer/index.astro](src/pages/kariyer/index.astro) | Kariyer — "çok yakında" tanıtım sayfası |
 | [src/pages/kariyer/kayit.astro](src/pages/kariyer/kayit.astro) | Kayıt sayfasının başlık ve açıklaması |
 | [src/pages/referanslar.astro](src/pages/referanslar.astro) | Referanslar |
-| [src/pages/makaleler/index.astro](src/pages/makaleler/index.astro) | Makaleler listesi — seri başlıkları burada |
+| [src/pages/makaleler/index.astro](src/pages/makaleler/index.astro) | Makaleler listesi — seri başlıkları burada. Kutuların sırası elle verilmez: en son yazısı en yeni olan kutu (dizi ya da "Bağımsız yazılar") en üstte durur |
 
 ## 4. Kayıt formu ve profil (kod)
 

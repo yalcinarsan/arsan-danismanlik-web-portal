@@ -19,7 +19,8 @@ const kisaOzet = (oz: string | undefined) => {
 };
 
 // Seri sunum bilgisi (metin dizeleri burada; bölüm verisi makalelerden türetiliyor).
-// Sıra: en yeni seri üstte.
+// Kutuların sırası elle verilmez: en son yazısı en yeni olan kutu (seri ya da
+// "Bağımsız yazılar") en üstte durur. Bkz. aşağıdaki `kutular`.
 // birlesik: 'Tek sayfada oku' sayfası (varsa). devamEdiyor: seri henüz tamamlanmadı.
 const seriMeta: Record<string, { label: string; altBaslik: string; ozet: string; birlesik?: string; devamEdiyor?: boolean }> = {
   'strateji-nasil-kurulur': {
@@ -41,9 +42,9 @@ const seriMeta: Record<string, { label: string; altBaslik: string; ozet: string;
     birlesik: '/makaleler/otomotivde-elektrifikasyon/',
   },
 };
-const SIRA = ['strateji-nasil-kurulur', 'beyond-the-balance-sheet', 'otomotivde-elektrifikasyon'];
+const enYeniTarih = (yazilar: typeof all) => Math.max(...yazilar.map((a) => a.data.tarih.getTime()));
 
-const seriler = SIRA
+const seriler = Object.keys(seriMeta)
   .filter((key) => all.some((a) => a.data.seri === key))
   .map((key) => {
     const bolumler = all
@@ -61,6 +62,7 @@ const seriler = SIRA
       key,
       ...seriMeta[key],
       bolumSayisi: bolumler.length,
+      sonTarih: enYeniTarih(bolumler),
       kapak: ilk?.data.kapakGorseli?.src,
       tarihAralik,
       ilkSlug: ilk?.slug,
@@ -79,6 +81,14 @@ const tekYazilar = all
     ozet: a.data.ozet,
     tarihStr: `${a.data.tarih.getDate()} ${AYLAR[a.data.tarih.getMonth()]} ${a.data.tarih.getFullYear()}`,
   }));
+
+// Ana sütundaki kutular ve yan listedeki süzgeçler aynı sırayı izler:
+// en son yazısı en yeni olan kutu en üstte.
+type Kutu = { tur: 'seri'; seri: (typeof seriler)[number]; sonTarih: number } | { tur: 'tek'; sonTarih: number };
+const kutular: Kutu[] = [
+  ...seriler.map((s) => ({ tur: 'seri' as const, seri: s, sonTarih: s.sonTarih })),
+  ...(tekYazilar.length > 0 ? [{ tur: 'tek' as const, sonTarih: enYeniTarih(all.filter((a) => !a.data.seri)) }] : []),
+].sort((a, b) => b.sonTarih - a.sonTarih);
 
 // Tüm makaleler tarihe göre (yeni->eski). İlk TUMU_ADET tanesi "Tümü" görünümünde;
 // gerisi gizli ama bir seri filtrelenince o serinin tamamı görünür.
@@ -106,7 +116,8 @@ const sonYayinlananlar = [...all]
 
     <div class="mt-10 lg:grid lg:grid-cols-4 lg:gap-12">
       <div class="lg:col-span-3 space-y-8">
-      {tekYazilar.length > 0 && (
+      {kutular.map((k) => {
+        if (k.tur === 'tek') return (
         <article class="border border-warm-border bg-kart">
           <div class="p-6 sm:p-7">
             <p class="text-[0.8rem] font-medium text-warm-500 mb-2">Bir diziye bağlı olmayan yazılar · {tekYazilar.length} yazı</p>
@@ -122,8 +133,9 @@ const sonYayinlananlar = [...all]
             </ul>
           </div>
         </article>
-      )}
-      {seriler.map((s) => (
+        );
+        const s = k.seri;
+        return (
         <article class="overflow-hidden border border-warm-border bg-kart">
           {s.kapak && (
             <img src={s.kapak} alt="" loading="lazy" class="h-44 w-full border-b border-warm-border object-cover" />
@@ -161,7 +173,8 @@ const sonYayinlananlar = [...all]
             </div>
           </div>
         </article>
-      ))}
+        );
+      })}
       </div>
 
       <aside class="hidden lg:block lg:col-span-1">
@@ -169,10 +182,10 @@ const sonYayinlananlar = [...all]
           <p class="text-[0.95rem] font-semibold text-ink mb-3">Son yayınlananlar</p>
           <div class="mb-4 flex flex-wrap gap-1.5">
             <button type="button" class="f-pill f-active" data-filtre="all">Tümü</button>
-            {seriler.map((s) => (
-              <button type="button" class="f-pill" data-filtre={s.key}>{s.label}</button>
-            ))}
-            {tekYazilar.length > 0 && <button type="button" class="f-pill" data-filtre="tek">Bağımsız</button>}
+            {kutular.map((k) => k.tur === 'tek'
+              ? <button type="button" class="f-pill" data-filtre="tek">Bağımsız</button>
+              : <button type="button" class="f-pill" data-filtre={k.seri.key}>{k.seri.label}</button>
+            )}
           </div>
           <ul class="space-y-4">
             {sonYayinlananlar.map((a) => (
