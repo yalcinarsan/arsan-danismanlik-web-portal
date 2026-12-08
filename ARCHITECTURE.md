@@ -27,7 +27,7 @@ Amaç: proje büyüdükçe "biz buna neden böyle karar vermiştik?" sorusuna ge
 - Makaleler `src/content/articles/` altında birer **markdown dosyası** (Astro "Content Collections" — hafif bir şema/liste sistemi, geleneksel bir CMS değil).
 - Görsel ve tablolar `public/images/articles/` altında makale klasörlerinde tutuluyor; yazı içindekiler `<figure>/<figcaption>` ile makaleye gömülüyor.
 - Makale kapağı isteğe bağlı. Kullanıldığında frontmatter içindeki masaüstü ve mobil görsel yolları, 1200×630 paylaşım görseli, `alt` ve `altyazi` alanları birlikte tanımlanıyor. Kapak, metin ile içerik navigasyonunun ortak genişliğini kullanıyor; metin ve sağdaki navigasyon kapağın altında başlıyor. Tarayıcı uygun boyuttaki WebP’yi seçiyor; paylaşım görseli Open Graph, X kartı ve Article yapılandırılmış verisinde kullanılıyor.
-- Kapaklarda sıcak kırık beyaz zeminli grafit karakalem ve anlam taşıyan petrol yeşili vurgu esas. Üretim, erişilebilirlik, web–vault eşleştirmesi ve yayın standardı [MAKALE-GORSEL-DILI.md](MAKALE-GORSEL-DILI.md) içinde tutuluyor.
+- Kapaklarda sıcak kırık beyaz zeminli grafit karakalem ve anlam taşıyan petrol yeşili vurgu esas; 8 Aralık 2026'dan beri yeni kapaklar sade yaklaşımla (tek nesne, bol boş kâğıt, tek yeşil fark) yapılıyor. Üretim, erişilebilirlik, web–vault eşleştirmesi ve yayın standardı [MAKALE-GORSEL-DILI.md](MAKALE-GORSEL-DILI.md) içinde tutuluyor.
 - **Sıkı taşıma kuralı:** makaleler kaynağından **birebir tam metin** taşınıyor (özet/parafraz yok), **bold vurgular** da orijinaline birebir uyuyor.
 - Bu yaklaşımın bilinçli sınırı: içerik düzenlemek git+markdown bilgisi (ya da bu oturum) gerektiriyor — tek başına tarayıcıdan "yaz-yayınla" yapılamıyor. Şu an (tek yazar, ayda birkaç makale) bu yeterli; ölçek büyürse git üzerine hafif bir arayüz (Keystatic, Decap CMS gibi) eklenebilir.
 
@@ -58,6 +58,9 @@ Amaç: proje büyüdükçe "biz buna neden böyle karar vermiştik?" sorusuna ge
 ---
 
 ## 3. Karar Günlüğü
+
+**2026-12-08 — Makale kapaklarında sade yaklaşım kalıcı kural**
+Strateji Nasıl Kurulur dizisinin üretici kapağında, kapakların tekdüzeleştiği, çok öğe taşıdığı ve okurun sahneyi doğru yorumlayıp yorumlamadığının belli olmadığı gerekçesiyle sade bir yaklaşım denendi; bayi ve distribütör kapakları da aynı dille yenilendi (7 Aralık). Yalçın bu yaklaşımın kalıcı olmasına karar verdi. Kâğıt, grafit çizgi, petrol yeşili ve 2:1 oran aynı kalıyor; sahne tek nesneye ya da sayılabilir bir nesne düzenine iniyor, insan ve arka plan yok, görselin büyük kısmı boş kâğıt, yeşil tek yerde. Ölçüt: altyazıyı görmeden bakan biri ana fikri tek cümleyle söyleyebilmeli, telefonda da. Yazı, logo ve amblem yok; önceki kuraldaki ölçülü marka işareti seçeneği yeni kapaklarda kullanılmıyor. Önceki panoramik kapaklar olduğu gibi kalıyor. Ayrıntı: [MAKALE-GORSEL-DILI.md](MAKALE-GORSEL-DILI.md).
 
 **2026-10-20 — Kayıt formu marka listesi büyütüldü (39 → 55)**
 Bir aday Tesla'nın listede olmadığını bildirdi. Liste 23 Temmuz'da yazım tutarlılığı için hızlıca kurulmuştu, hangi markanın neden girdiğine dair bir ölçüt yazılmamıştı. Tesla'ya ek olarak adayların "Diğer" alanına elle yazdığı otomotiv markaları listeye alındı: BMC, Chevrolet, Jaecoo, Karsan, Lexus, Maxus, Mazda, Omoda, SsangYong, Subaru, Temsa. Yalçın'ın kararıyla iki teker, tarım ve dorse markaları da seçenek oldu: Agrolia, Honda Motosiklet, Tırsan, Volta ve tek seçenek olarak "Vespa / Aprilia / Piaggio" (aynı grup). Artık üretilmeyen markalar (Rover, Saab, Daewoo) ve holding/şirket adları (Musoshi, HBS) "Diğer"de kalır. Ölçüt: liste, "Diğer"e elle yazılanlara bakılarak büyütülür; eski kayıtlar düzenleme açılınca kendiliğinden listeyle eşleşir, veritabanında değişiklik gerekmez.

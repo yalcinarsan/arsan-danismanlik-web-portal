@@ -1,6 +1,6 @@
 # Makale Kapak Görseli Planı
 
-**Durum:** Otomotiv ve Şirket Analizi kapakları tamamlandı. Strateji Nasıl Kurulur serisinin üç kapağı sade yaklaşımla (tek nesne, sayılabilir düzen, tek yeşil araç) yapılıp yerleştirildi — 7 Aralık 2026
+**Durum:** Otomotiv ve Şirket Analizi kapakları tamamlandı. Strateji Nasıl Kurulur serisinin üç kapağı sade yaklaşımla (tek nesne, sayılabilir düzen, tek yeşil araç) yapılıp yerleştirildi — 7 Aralık 2026. Sade yaklaşım 8 Aralık 2026'da kalıcı kural oldu; yeni kapaklar [MAKALE-GORSEL-DILI.md](MAKALE-GORSEL-DILI.md)'deki kalıpla yapılır.
 
 **Referans:** [MAKALE-GORSEL-DILI.md](MAKALE-GORSEL-DILI.md)
 
@@ -182,7 +182,7 @@ Bu harita, makalelerin kapaklarını birbirinin tekrarı olmadan üretmek için 
 
 **Ana fikir:** Dolu fabrika her dönemde (boşa göre) daha çok kazanır; ne kadar doluluğun yeterli olduğunu ise içinden geçilen dönemin koşulları belirler.
 
-**Yaklaşım değişikliği (7 Aralık 2026):** İlk taslak, dizinin önceki kapaklarının kalıbını izliyordu (montaj holü panoraması, önde platformda yöneticiler). Yalçın, kapakların tekdüzeleştiğini, çok öğe taşıdığını ve okurun tarif edilen senaryoyu doğru yorumladığından kuşkulu olduğunu söyledi; daha sade bir yaklaşım istedi. Uygulanan yaklaşım "aynı el, tek nesne": kâğıt, grafit çizgi, tek petrol yeşili dokunuş ve 2:1 oran korunur; sahne tek bir nesneye iner, çevresi boş kâğıt kalır, insan ve arka plan yoktur. Ölçüt: altyazıyı görmeden bakan biri ana fikri tek cümleyle söyleyebilmeli, telefonda da (yaklaşık 343×171 piksel). Bu yaklaşımın rehbere genel kural olarak girmesi ve dizinin ilk iki kapağının bu dille yeniden yapılması karara bağlanmadı (öneriler: bayi için araç anahtarlarıyla dolu pano, distribütör için limanda vinçte asılı tek otomobil).
+**Yaklaşım değişikliği (7 Aralık 2026):** İlk taslak, dizinin önceki kapaklarının kalıbını izliyordu (montaj holü panoraması, önde platformda yöneticiler). Yalçın, kapakların tekdüzeleştiğini, çok öğe taşıdığını ve okurun tarif edilen senaryoyu doğru yorumladığından kuşkulu olduğunu söyledi; daha sade bir yaklaşım istedi. Uygulanan yaklaşım "aynı el, tek nesne": kâğıt, grafit çizgi, tek petrol yeşili dokunuş ve 2:1 oran korunur; sahne tek bir nesneye iner, çevresi boş kâğıt kalır, insan ve arka plan yoktur. Ölçüt: altyazıyı görmeden bakan biri ana fikri tek cümleyle söyleyebilmeli, telefonda da (yaklaşık 343×171 piksel). Bu yaklaşımın rehbere genel kural olarak girmesi ve dizinin ilk iki kapağının bu dille yeniden yapılması o gün karara bağlanmamıştı (öneriler: bayi için araç anahtarlarıyla dolu pano, distribütör için limanda vinçte asılı tek otomobil). Sonra: ilk iki kapak aynı gün yeniden yapıldı (aşağıda ve 1., 2. bölüm kayıtlarında); 8 Aralık'ta Yalçın "sade kapak tarzı kalıcı yaklaşım olsun" dedi, kural rehbere girdi.
 
 **Sahne:** Montaj hattının tavan konveyörü, yandan ve göz hizasından. Soldaki dört askıda kapısız gövdeler, sonuncusu petrol yeşili; sonraki sekiz askı boş ve hat sağda boş kâğıda karışarak uzaklaşıyor. Hattın üçte biri dolu (Tofaş'ın 2025 doluluğu %33; rastlantı, ama yazıyla örtüşüyor).
 
