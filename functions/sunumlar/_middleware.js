@@ -13,6 +13,7 @@
  *   /sunumlar/audi-turkiye-elektrifikasyona-giris/
  *                                              -> SIFRE_AUDI_TURKIYE_ELEKTRIFIKASYONA_GIRIS
  *   /sunumlar/ford-otosan-mdd/                 -> SIFRE_FORD_OTOSAN_MDD
+ *   /sunumlar/elektrifikasyon-101/             -> SIFRE_ELEKTRIFIKASYON_101
  *
  * KURULUM:
  *   Cloudflare Pages → proje → Settings → Variables and Secrets → Production'a
