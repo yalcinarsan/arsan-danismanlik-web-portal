@@ -142,11 +142,11 @@ Bugün "normal" saydığımız fosil yakıtlı ulaşım, bu eğrinin son 200 yı
 
 ---
 
-![Elektrik motoru ve yerini aldığı içten yanmalı motor, radyatör ve egzoz sistemi. Kaynak: Electric Classic Cars](public/sunumlar/elektrifikasyon-101/ice-ve-elektrik-motoru.jpg)
+![İçten yanmalı araçta 100'ün üzerinde hareketli parça, elektrikli araçta 3. Kaynak: UBS Group analizi](public/sunumlar/elektrifikasyon-101/img-10.png)
 
 ---
 
-![İçten yanmalı araçta 100'ün üzerinde hareketli parça, elektrikli araçta 3. Kaynak: UBS Group analizi](public/sunumlar/elektrifikasyon-101/img-10.png)
+![Elektrik motoru ve yerini aldığı içten yanmalı motor, radyatör ve egzoz sistemi. Kaynak: Electric Classic Cars](public/sunumlar/elektrifikasyon-101/ice-ve-elektrik-motoru.jpg)
 
 ---
 
@@ -278,7 +278,7 @@ Pazarın en hızlı büyüyen grubu **mild hibrit**: bu yıl +%32 ile pazarın d
 
 ---
 
-## 1. Seans — akılda kalacak beş şey
+## Akılda kalacak beş şey
 
 1. Elektrifikasyon otomotivle sınırlı değil ama tartışma otomobil üzerinden yürüyor.
 2. Elektrik motoru verimli ve basit; asıl sorun **enerjinin depolanması.**
@@ -287,9 +287,7 @@ Pazarın en hızlı büyüyen grubu **mild hibrit**: bu yıl +%32 ile pazarın d
 5. **"Hibrit" tek bir şey değil.** Mild hibrit fişe takılmaz, en hızlı büyüyen grup o; ilk netleştirilecek şey bu.
 
 ---
-# 2. Seans — Şarj, menzil ve müşteri soruları
-
-10:30 – 11:45
+# Şarj, menzil ve müşteri soruları
 
 ---
 
@@ -620,7 +618,7 @@ Bunun pratikteki karşılığı şu: **karşınızdaki müşteri konuyu sizden d
 
 # Bugün test sürüşü de var
 
-Öğleden sonra, Audi Connect eğitiminin ardından iki grup hâlinde (14:45 ve 15:45). Direksiyona geçtiğinizde bakmanızı önerdiklerim:
+Direksiyona geçtiğinizde bakmanızı önerdiklerim:
 
 - **İlk 10 saniye:** kalkıştaki tork ve sessizlik. Müşterinin telefonda anlatmakta zorlanacağınız farkı yaşadığı an burası.
 - **Rejeneratif frenleme:** gazdan ayağı çekince ne oluyor?
@@ -641,13 +639,13 @@ Bunun pratikteki karşılığı şu: **karşınızdaki müşteri konuyu sizden d
 
 # Sıradaki: Audi Connect
 
-Öğleden sonra Mehmet Sabri Yangın'la bağlantılı araç konusuna geçiyorsunuz:
+Mehmet Sabri Yangın'la bağlantılı araç konusuna geçiyorsunuz:
 
 - Araca uzaktan erişim ve katma değerli hizmetler
 - Kullanıcı profilleri
 - Rota planlama
 
-Rota planlama bu sabah konuştuğumuz menzil ve şarj hesabının aracın içindeki karşılığı.
+Rota planlama, konuştuğumuz menzil ve şarj hesabının aracın içindeki karşılığı.
 
 ---
 # Soru, yorum ve kapanış
