@@ -178,11 +178,11 @@ Hikâyenin tamamı bu makasın kapanması.
 
 ---
 
-![Aynı miktar enerjiyle elektrikli otomobil yaklaşık 2,5 kat daha fazla yol gider](public/sunumlar/elektrifikasyon-101/img-13.png)
+![10 litre benzin, yaklaşık 90 kWh'lik bir bataryanın enerjisini üretebiliyor](public/sunumlar/elektrifikasyon-101/img-12.png)
 
 ---
 
-![10 litre benzin, yaklaşık 90 kWh'lik bir bataryanın enerjisini üretebiliyor](public/sunumlar/elektrifikasyon-101/img-12.png)
+![Aynı miktar enerjiyle elektrikli otomobil yaklaşık 2,5 kat daha fazla yol gider](public/sunumlar/elektrifikasyon-101/img-13.png)
 
 ---
 
@@ -247,7 +247,7 @@ En az 100 yıllık bir fikir. Değişen şey fikir değil, bataryanın ağırlı
 
 - **Tam elektrikli artıyor:** her beş yeni otomobilden biri. Altı yıl önce bu müşteri neredeyse yoktu.
 - **Artış, pazar daralırken oldu.**
-- **Üst segmentte daha yoğun:** 160 kW üstü elektrikliler, 2000 cc üstü benzinli ve dizellerin on katından fazla. Audi müşterisinde elektrikli oranı pazar ortalamasının üzerinde.
+- **Üst segmentte daha yoğun:** 160 kW üstü elektrikliler, 2000 cc üstü benzinli ve dizellerin on katından fazla.
 
 Not: dünya grafiklerinde Türkiye rakamı biraz daha yüksek görünür — IEA şarjlı hibritleri de elektrikliye sayıyor, ODMD saymıyor.
 
@@ -265,19 +265,6 @@ Pazarın en hızlı büyüyen grubu **mild hibrit**: bu yıl +%32 ile pazarın d
 
 ---
 
-## Hangi gruptan ne tür soru gelir?
-
-| Grup | Yönü | Tipik soru |
-| --- | --- | --- |
-| **Tam elektrikli (BEV)** | artıyor | Kaç saatte dolar, kaç km gider, eve cihaz kurulur mu, istasyon arızalı |
-| **Mild hibrit (mHEV)** | hızla artıyor | Elektrifikasyona özgü bir soru yok — kullanıcı açısından benzinliden farksız |
-| **Şarjlı hibrit (PHEV)** | yeni satış sert yavaşladı | Elektrik menzili bitince ne oluyor, evde şarj şart mı |
-| **Benzinli / dizel** | azalıyor ama hâlâ yarıya yakın | "Elektrikliye geçsem mi" — bilgi sorusu |
-
-Şarjlı hibritte yeni satış bu yıl sert yavaşladı (37.306'dan 3.791'e) ama devam ediyor; üstelik geçmiş yılların araçları yolda.
-
----
-
 ## Akılda kalacak beş şey
 
 1. Elektrifikasyon otomotivle sınırlı değil ama tartışma otomobil üzerinden yürüyor.
@@ -287,7 +274,7 @@ Pazarın en hızlı büyüyen grubu **mild hibrit**: bu yıl +%32 ile pazarın d
 5. **"Hibrit" tek bir şey değil.** Mild hibrit fişe takılmaz, en hızlı büyüyen grup o; ilk netleştirilecek şey bu.
 
 ---
-# Şarj, menzil ve müşteri soruları
+# Terminoloji, şarj, menzil
 
 ---
 
@@ -375,7 +362,7 @@ Müşteriye sorulacak sıra: Nereye takıyorsunuz, cihaz kaç kW, araç kaç kW 
 
 ## Örnek 1
 
-Audi Q4 e-tron 55 aracımızın net batarya kapasitesi **77 kWh**, yerleşik şarj cihazı kapasitesi **11 kW**
+Bir elektrikli otomobilin net batarya kapasitesi **77 kWh**, yerleşik şarj cihazı kapasitesi **11 kW**
 
 Bu aracı bataryası tamamen boşken 11 kW gücünde bir AC şarj cihazına bağlarsak yaklaşık kaç saatte şarj olur?
 
@@ -387,7 +374,7 @@ Bu aracı bataryası tamamen boşken 11 kW gücünde bir AC şarj cihazına bağ
 
 ## Örnek 2
 
-Audi Q8 e-tron aracımızın net batarya kapasitesi **106 kWh**, yerleşik şarj cihazı kapasitesi **11 kW**.
+Daha büyük bataryalı bir otomobilin net batarya kapasitesi **106 kWh**, yerleşik şarj cihazı kapasitesi **11 kW**.
 
 Aracı **22 kW'lık** bir AC şarj cihazına bağlarsak kaç saatte şarj olur?
 
@@ -401,7 +388,7 @@ Aracı **22 kW'lık** bir AC şarj cihazına bağlarsak kaç saatte şarj olur?
 
 ## Örnek 3
 
-Audi A6 e-tron aracımızın batarya kapasitesi **95 kWh**, yerleşik şarj cihazı kapasitesi **11 kW**, DC şarj kapasitesi **150 kW**.
+Bir başka otomobilin batarya kapasitesi **95 kWh**, yerleşik şarj cihazı kapasitesi **11 kW**, DC şarj kapasitesi **150 kW**.
 
 Aracı maksimum 120 kW güç verebilen bir DC şarj cihazına bağlarsak %80 şarja kaç saatte ulaşır?
 
@@ -426,7 +413,7 @@ Bu ayrımı kaçırmak, en kolay yapılabilecek hatalardan biri: AC ve DC hesab�
 
 ## Evdeki gerçek: aynı araç, dört farklı süre
 
-Audi Q4 e-tron 55 (77 kWh) sıfırdan tam doluya:
+Örnek 1'deki otomobil (77 kWh) sıfırdan tam doluya:
 
 | Bağlantı                    | Güç    | Yaklaşık süre |
 | --------------------------- | ------ | ------------- |
@@ -637,17 +624,6 @@ Direksiyona geçtiğinizde bakmanızı önerdiklerim:
 
 ---
 
-# Sıradaki: Audi Connect
-
-Mehmet Sabri Yangın'la bağlantılı araç konusuna geçiyorsunuz:
-
-- Araca uzaktan erişim ve katma değerli hizmetler
-- Kullanıcı profilleri
-- Rota planlama
-
-Rota planlama, konuştuğumuz menzil ve şarj hesabının aracın içindeki karşılığı.
-
----
 # Soru, yorum ve kapanış
 
 Yalçın Arsan: yalcinarsan@arsandanismanlik.com.tr
