@@ -150,10 +150,6 @@ Bugün "normal" saydığımız fosil yakıtlı ulaşım, bu eğrinin son 200 yı
 
 ---
 
-![Aynı miktar enerjiyle elektrikli otomobil yaklaşık 2,5 kat daha fazla yol gider](public/sunumlar/elektrifikasyon-101/img-13.png)
-
----
-
 ## Madem bu kadar verimli, neden şimdiye kadar yaygınlaşmadı?
 
 **2. Enerjinin doğası**
@@ -163,10 +159,6 @@ EA yaygınlaşmasının en büyük engeli: **enerji, depolaması çok zor bir va
 - Elektrik ihtiyacının yüksek olduğu saatlerde enerjiyi bataryalardan kullanamıyoruz.
     - İnsan örneği: bir hafta aralıksız dinlensek ertesi gün maraton koşabilir miyiz?
 - Depolaması zor olduğu için enerjiyi tüketileceği anda üretmek en kolay çözüm: içten yanmalı motorun ve aktarma organlarının tüm verimsizliğine rağmen **fosil yakıtların enerji yoğunluğu çok yüksek.**
-
----
-
-![10 litre benzin, yaklaşık 90 kWh'lik bir bataryanın enerjisini üretebiliyor](public/sunumlar/elektrifikasyon-101/img-12.png)
 
 ---
 
@@ -183,6 +175,14 @@ EA yaygınlaşmasının en büyük engeli: **enerji, depolaması çok zor bir va
 - **10 yıl sonra?** Belki 200 kg
 
 Hikâyenin tamamı bu makasın kapanması.
+
+---
+
+![Aynı miktar enerjiyle elektrikli otomobil yaklaşık 2,5 kat daha fazla yol gider](public/sunumlar/elektrifikasyon-101/img-13.png)
+
+---
+
+![10 litre benzin, yaklaşık 90 kWh'lik bir bataryanın enerjisini üretebiliyor](public/sunumlar/elektrifikasyon-101/img-12.png)
 
 ---
 
