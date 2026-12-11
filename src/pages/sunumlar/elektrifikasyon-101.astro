@@ -202,6 +202,20 @@ const sunumTarihi = '';
       .slide.genis .slide-inner { max-width:1680px; }
       .slide.genis img { max-height:78vh; }
 
+      /* Görsel + yanında kısa yazı (ör. motor türü slaytındaki gif'ler ve verim
+         oranları). md'de <div class="yan-yana"> içine boş satırlarla ayrılmış bir
+         görsel ve bir paragraf yazılıyor; Obsidian'da alt alta, sitede yan yana. */
+      .slide .yan-yana { display:grid; grid-template-columns:1fr 1fr; align-items:center;
+        column-gap:2.5em; margin:.6em 0; }
+      .slide .yan-yana p { margin:0; }
+      .slide .yan-yana p:first-child { justify-self:end; }
+      .slide .yan-yana p:last-child { justify-self:start; }
+      .slide .yan-yana p img { max-height:28vh; margin:0; }
+      .slide .yan-yana p strong { font-family:'Fraunces',serif; font-weight:600;
+        font-size:clamp(20px,2.4vw,36px); white-space:nowrap; }
+      @media (max-width:640px){ .slide .yan-yana { column-gap:1em; }
+        .slide .yan-yana p strong { white-space:normal; } }
+
       /* kapak slaytı biraz daha havalı dursun */
       .slide:first-child h1 { font-size:clamp(32px,6vw,72px); }
 

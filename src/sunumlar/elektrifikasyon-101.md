@@ -136,8 +136,21 @@ Bugün "normal" saydığımız fosil yakıtlı ulaşım, bu eğrinin son 200 yı
 
 **1. Motor türü**
 
+<div class="yan-yana">
+
 ![İçten yanmalı motor: yaklaşık %25 verim](public/sunumlar/elektrifikasyon-101/img-08.gif)
+
+**%25 verim**
+
+</div>
+
+<div class="yan-yana">
+
 ![Elektrik motoru: %100'e yakın verim](public/sunumlar/elektrifikasyon-101/img-09.gif)
+
+**%100'e yakın verim**
+
+</div>
 
 
 ---
@@ -262,6 +275,18 @@ Pazarın en hızlı büyüyen grubu **mild hibrit**: bu yıl +%32 ile pazarın d
 | "Hibrit aldım"             | çoğunlukla **mHEV** | **Hayır**              |
 | "Şarjlı hibrit", "plug-in" | PHEV                | Evet                   |
 | "Elektrikli"               | BEV                 | Evet, tek enerji kaynağı |
+
+---
+
+## Tipik elektrikli araç kullanıcısı
+
+- Yeniliğe açık
+- Teknoloji konusunda ilerici ve cesur
+- Araştırmacı ve bilgili, bildiklerini anlatmayı seven
+- Tasarrufu seven ama fiyat hassasiyeti yüksek olmayan
+- Çevre ve toplumsal konulara duyarlı
+
+Bunun pratikteki karşılığı şu: **karşınızdaki müşteri konuyu sizden daha derin araştırmış olabilir.** Bilmediğini söylemek, bildiğini sanmaktan her zaman güvenli.
 
 ---
 
@@ -591,19 +616,7 @@ Test sürüşünde müşterinin ilk 10 saniyede fark edeceği şey bu üçü. Te
 
 ---
 
-## Tipik elektrikli araç kullanıcısı
-
-- Yeniliğe açık
-- Teknoloji konusunda ilerici ve cesur
-- Araştırmacı ve bilgili, bildiklerini anlatmayı seven
-- Tasarrufu seven ama fiyat hassasiyeti yüksek olmayan
-- Çevre ve toplumsal konulara duyarlı
-
-Bunun pratikteki karşılığı şu: **karşınızdaki müşteri konuyu sizden daha derin araştırmış olabilir.** Bilmediğini söylemek, bildiğini sanmaktan her zaman güvenli.
-
----
-
-# Bugün test sürüşü de var
+# Test sürüşünde dikkate değer konu başlıkları
 
 Direksiyona geçtiğinizde bakmanızı önerdiklerim:
 
