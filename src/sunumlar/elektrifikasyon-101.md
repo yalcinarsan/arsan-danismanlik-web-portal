@@ -4,33 +4,15 @@ Yalçın Arsan · Arsan Danışmanlık
 
 ---
 
-# Günün akışı
-
-| Saat          | Blok                    | İçerik                                 |
-| ------------- | ----------------------- | -------------------------------------- |
-| 09:00 – 10:15 | **EV eğitimi 1. seans** | Elektrifikasyona giriş                 |
-| 10:15 – 10:30 | Kahve molası            |                                        |
-| 10:30 – 11:45 | **EV eğitimi 2. seans** | Şarj, menzil, müşteri soruları         |
-| 11:45 – 13:00 | Öğle yemeği             |                                        |
-| 13:00 – 14:45 | Audi Connect eğitimi    | Mehmet Sabri Yangın, iki seans         |
-| 14:45 – 16:45 | Test sürüşü             | İki grup hâlinde                       |
-
-Workinton Next Level · Eskişehir Yolu, Next Level AVM · Çankaya, Ankara
-
----
-
 # Günün amacı
 
 1. Elektrifikasyon ve elektrikli araçlar konusunda ortak bir bilgi seviyesi
     - Ne oluyor, neden şimdi oluyor, nasıl oluyor?
-2. Elektrikli araç sorularını **hesaplayarak** yanıtlayabilmek
-    - Şarj süresi, menzil, ev şarjı, kablo ve soket, maliyet
+2. Temel teknik terminolojiye hakim hale gelmek
 
 ---
 
-# 1. Seans — Elektrifikasyona giriş
-
-09:00 – 10:15
+# Elektrifikasyona giriş
 
 **Bir 'paradigma' değişikliği olarak dünyada elektrifikasyon**
 
@@ -157,6 +139,10 @@ Bugün "normal" saydığımız fosil yakıtlı ulaşım, bu eğrinin son 200 yı
 ![İçten yanmalı motor: yaklaşık %25 verim](public/sunumlar/elektrifikasyon-101/img-08.gif)
 ![Elektrik motoru: %100'e yakın verim](public/sunumlar/elektrifikasyon-101/img-09.gif)
 
+
+---
+
+![Elektrik motoru ve yerini aldığı içten yanmalı motor, radyatör ve egzoz sistemi. Kaynak: Electric Classic Cars](public/sunumlar/elektrifikasyon-101/ice-ve-elektrik-motoru.jpg)
 
 ---
 
