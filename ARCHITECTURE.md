@@ -59,6 +59,9 @@ Amaç: proje büyüdükçe "biz buna neden böyle karar vermiştik?" sorusuna ge
 
 ## 3. Karar Günlüğü
 
+**2026-12-13 — Supabase projesi otomatik istekle uyanık tutuluyor**
+Supabase, "otomotiv insani" projesi için duraksatma uyarısı gönderdi: ücretsiz planda 7 gün boyunca yeterli veritabanı isteği almayan proje duraksatılır ve OI sayfaları çalışmaz. Son kullanıcı girişi 29 Kasım'daydı; site gerçek kullanımda ama trafiği düzenli değil. Belgeye göre günde birkaç istek yetiyor. Çözüm: `.github/workflows/supabase-uyanik-tut.yml` günde üç kez girişsiz ziyaretçinin de çağırabildiği `public_stats` fonksiyonunu çağırır (yalnız okur, veri değiştirmez). Anahtarlar depo sırlarında; depo herkese açık olduğu için dosyaya yazılmadı. Alternatif: Pro plan (ayda 25 dolar); ücretli projede duraksatma hiç olmaz. GitHub 60 gün commit almayan depoda zamanlanmış işi kapatır; bu depo sık güncellendiği için sorun değil.
+
 **2026-12-08 — Makale kapaklarında sade yaklaşım kalıcı kural**
 Strateji Nasıl Kurulur dizisinin üretici kapağında, kapakların tekdüzeleştiği, çok öğe taşıdığı ve okurun sahneyi doğru yorumlayıp yorumlamadığının belli olmadığı gerekçesiyle sade bir yaklaşım denendi; bayi ve distribütör kapakları da aynı dille yenilendi (7 Aralık). Yalçın bu yaklaşımın kalıcı olmasına karar verdi. Kâğıt, grafit çizgi, petrol yeşili ve 2:1 oran aynı kalıyor; sahne tek nesneye ya da sayılabilir bir nesne düzenine iniyor, insan ve arka plan yok, görselin büyük kısmı boş kâğıt, yeşil tek yerde. Ölçüt: altyazıyı görmeden bakan biri ana fikri tek cümleyle söyleyebilmeli, telefonda da. Yazı, logo ve amblem yok; önceki kuraldaki ölçülü marka işareti seçeneği yeni kapaklarda kullanılmıyor. Önceki panoramik kapaklar olduğu gibi kalıyor. Ayrıntı: [MAKALE-GORSEL-DILI.md](MAKALE-GORSEL-DILI.md).
 

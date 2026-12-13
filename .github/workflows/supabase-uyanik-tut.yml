@@ -1,0 +1,45 @@
+# Otomotiv İnsanı veritabanını (Supabase ücretsiz plan) uyanık tutar.
+#
+# Supabase, ücretsiz plandaki projeyi 7 gün boyunca yeterli veritabanı
+# isteği almazsa duraksatır; o zaman OI sayfaları çalışmaz. Belgeye göre
+# "günde birkaç istek" yetiyor. Bu iş günde üç kez, girişsiz ziyaretçinin
+# de çağırabildiği public_stats fonksiyonunu çağırır (yalnız okur).
+#
+# Gerekli depo sırları (Settings → Secrets and variables → Actions):
+#   SUPABASE_URL       = .env'deki PUBLIC_SUPABASE_URL
+#   SUPABASE_ANON_KEY  = .env'deki PUBLIC_SUPABASE_ANON_KEY (zaten herkese açık anahtar)
+#
+# İstek başarısız olursa iş kırmızıya düşer ve GitHub e-postayla haber verir.
+# Not: GitHub, 60 gün hiç commit almayan depolarda zamanlanmış işleri kapatır.
+
+name: Supabase uyanık tut
+
+on:
+  schedule:
+    - cron: '17 5,13,21 * * *' # UTC; TSİ 08:17, 16:17, 00:17
+  workflow_dispatch: {}
+
+permissions: {}
+
+jobs:
+  durt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: public_stats çağır
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_ANON_KEY" ]; then
+            echo "Depo sırları eksik: SUPABASE_URL ve SUPABASE_ANON_KEY" >&2
+            exit 1
+          fi
+          kod=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 \
+            -X POST "$SUPABASE_URL/rest/v1/rpc/public_stats" \
+            -H "apikey: $SUPABASE_ANON_KEY" \
+            -H "Authorization: Bearer $SUPABASE_ANON_KEY" \
+            -H "Content-Type: application/json" \
+            --data '{}')
+          echo "public_stats: HTTP $kod"
+          [ "$kod" = "200" ]

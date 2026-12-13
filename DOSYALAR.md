@@ -82,6 +82,7 @@ Metin değişikliği için bile bana söylemen daha güvenli — bunlar çalış
 | [supabase/BENIOKU.md](supabase/BENIOKU.md) | **Veritabanı değişikliği nasıl yapılır** — `npm run db:*` komutları ve tek seferlik kurulum. Şema artık panele elle yapıştırılmıyor. |
 | [supabase/schema.sql](supabase/schema.sql) | Faz 1 şeması — **tarihî kayıt.** Yeni değişiklikler `supabase/migrations/` içine yazılır. |
 | [supabase/kurum-erisim.sql](supabase/kurum-erisim.sql) | **Kurum görünümü davetli erişimi** — `kurum_erisim` listesi + maskeli `kurum_havuzu()` fonksiyonu. Kime erişim verileceği Supabase panelinden bu tabloya yazılır. |
+| [.github/workflows/supabase-uyanik-tut.yml](.github/workflows/supabase-uyanik-tut.yml) | **Veritabanını uyanık tutar.** Supabase ücretsiz planı 7 gün hareketsiz kalan projeyi duraksatır; bu GitHub işi günde üç kez girişsiz `public_stats` fonksiyonunu çağırır. Depo sırları `SUPABASE_URL` ve `SUPABASE_ANON_KEY` gerekir; istek başarısız olursa GitHub e-postayla haber verir. |
 
 ## 5. Proje hafızası
 
