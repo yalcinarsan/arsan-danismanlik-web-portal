@@ -102,6 +102,9 @@ ongoruler:
   - id: geleneksel-ureticiler
     baslik: "Geleneksel üreticiler dönüşüme tam olarak adapte olamaz"
     alinti: "Geleneksel üreticiler tarihsel olarak donanım şirketleri ve bu paradigma değişimine adaptasyon sancıları çekiyor. Sancı çekmek de yanlış tarif olur: Hiç bir şekilde adapte olamıyor (ve bence olamayacaklar…)"
+    duzeltme: >-
+      "Hiç bir şekilde" fazla kesin bir ifadeydi. Doğrusu: tam olarak adapte olamayacaklar.
+    duzeltme_tarihi: "Aralık 2026"
     yazi: otomotivde-elektrifikasyon-01-neler-oluyor
     vade: "2031"
     gidisat: destekliyor
