@@ -59,6 +59,9 @@ Amaç: proje büyüdükçe "biz buna neden böyle karar vermiştik?" sorusuna ge
 
 ## 3. Karar Günlüğü
 
+**2026-12-29 — Öngörü defteri**
+Yazılardaki öngörüler güncel veriyle test ediliyor: `/ongoru-defteri` sayfası, ana sayfada `ana_sayfada: true` olan üç öngörü, ilgili yazıların sonunda "Bu yazıdaki öngörüler". Bütün metin ve durum tek dosyada (`src/icerik/ongoru-defteri.md`); tipler `src/lib/ongoru.ts`, parçalar `OngoruIsareti.astro` ve `OngoruListesi.astro`. İki kural: alıntılar yazıdan birebir alınır, ölçütler (Aralık 2026) sonradan değiştirilmez. Bir görüş değişirse eski söz silinmez, altına tarihli `duzeltme` yazılır. Sonraki kontrol: Mayıs 2027.
+
 **2026-12-13 — Supabase projesi otomatik istekle uyanık tutuluyor**
 Supabase, "otomotiv insani" projesi için duraksatma uyarısı gönderdi: ücretsiz planda 7 gün boyunca yeterli veritabanı isteği almayan proje duraksatılır ve OI sayfaları çalışmaz. Son kullanıcı girişi 29 Kasım'daydı; site gerçek kullanımda ama trafiği düzenli değil. Belgeye göre günde birkaç istek yetiyor. Çözüm: `.github/workflows/supabase-uyanik-tut.yml` günde üç kez girişsiz ziyaretçinin de çağırabildiği `public_stats` fonksiyonunu çağırır (yalnız okur, veri değiştirmez). Anahtarlar depo sırlarında; depo herkese açık olduğu için dosyaya yazılmadı. Alternatif: Pro plan (ayda 25 dolar); ücretli projede duraksatma hiç olmaz. GitHub 60 gün commit almayan depoda zamanlanmış işi kapatır; bu depo sık güncellendiği için sorun değil.
 

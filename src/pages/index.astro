@@ -7,6 +7,8 @@ import Sembol from '../components/semboller/Sembol.astro';
 import { getCollection } from 'astro:content';
 import { SERI_SEMBOL, SERI_AD, MENU_SEMBOL, tarihYaz } from '../lib/semboller';
 import { frontmatter as oi } from '../icerik/oi-cagri.md';
+import OngoruListesi from '../components/OngoruListesi.astro';
+import { defter, DEFTER_YOLU } from '../lib/ongoru';
 
 const kimizNeYapariz = [
   {
@@ -125,6 +127,14 @@ const yazilar = (await getCollection('articles', (a) => a.data.durum === 'yayın
     </section>
 
     <section class="bolum-blok">
+      <h2 class="bolum">{defter.h1}</h2>
+      <div class="serit"></div>
+      <p class="aciklama defter-giris">{defter.ana_sayfa_metin}</p>
+      <OngoruListesi ongoruler={defter.ongoruler.filter((o) => o.ana_sayfada)} />
+      <p class="mt-5"><a href={DEFTER_YOLU} class="tum">Bütün öngörüler ve ölçütleri →</a></p>
+    </section>
+
+    <section class="bolum-blok">
       <h2 class="bolum">Sitede</h2>
       <div class="serit"></div>
       <ul class="liste">
@@ -154,6 +164,7 @@ const yazilar = (await getCollection('articles', (a) => a.data.durum === 'yayın
   .etiket a, .tum { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
   .etiket a:hover, .tum:hover { text-decoration-thickness: 2px; }
   .aciklama { margin: 0; max-width: 38em; font-size: 1.0625rem; line-height: 1.65; }
+  .defter-giris { margin: 1.35rem 0 .35rem; }
   .alt-ad { display: block; color: #6b6b6b; font-size: .9rem; font-weight: 400; margin: .2rem 0 0 1.55rem; }
   .rozet {
     display: table; background: #007179; color: #fff; font-size: .75rem; font-weight: 600;

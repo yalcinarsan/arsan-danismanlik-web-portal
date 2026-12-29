@@ -1,0 +1,19 @@
+---
+// Öngörü defterinin işareti: ▲ destekliyor, ▼ ters, △ henüz erken.
+// Sitenin lamba kuralıyla aynı: veri konuştuysa dolu ve turkuaz, konuşmadıysa boş ve siyah.
+import { GIDISAT_AD, type Gidisat } from '../lib/ongoru';
+interface Props { gidisat: Gidisat; yazili?: boolean; }
+const { gidisat, yazili = true } = Astro.props;
+---
+<span class:list={['isaret', gidisat]}>
+  <svg viewBox="0 0 20 18" width="0.95em" height="0.86em" aria-hidden="true">
+    <path d={gidisat === 'ters' ? 'M1.5 1.5h17L10 16.5z' : 'M10 1.5l8.5 15h-17z'} />
+  </svg>
+  <span class={yazili ? '' : 'sr-only'}>{GIDISAT_AD[gidisat]}</span>
+</span>
+
+<style>
+  .isaret { display: inline-flex; align-items: baseline; gap: .5em; white-space: nowrap; }
+  .isaret svg { flex: none; fill: #007179; stroke: #007179; stroke-width: 1.8; stroke-linejoin: round; }
+  .isaret.erken svg { fill: none; stroke: #111; }
+</style>

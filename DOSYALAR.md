@@ -23,6 +23,7 @@ site otomatik olarak yeni metni kullanır.
 > alan olmak zorunda. Kural: **paragrafsa gövdeye, tasarımda yuvası varsa üste.**
 
 | [src/icerik/ev-verileri.md](src/icerik/ev-verileri.md) | **EA Verileri** sayfasının tüm metni — başlık, giriş, her grafiğin altındaki not |
+| [src/icerik/ongoru-defteri.md](src/icerik/ongoru-defteri.md) | **Öngörü defteri**nin tüm metni ve durumu: defter sayfası (/ongoru-defteri), ana sayfadaki kısa bölüm ve yazı sonlarındaki "Bu yazıdaki öngörüler" listesi. Kurallar dosyanın başında: alıntılar yazıdan birebir, ölçütler sonradan değişmez |
 | [src/icerik/otomotiv-insani.md](src/icerik/otomotiv-insani.md) | **Otomotiv İnsanı manifestosu** — üstteki alanlar (başlık, slogan, buton yazıları, e-posta) + gövde metni |
 | [src/icerik/kvkk.md](src/icerik/kvkk.md) | **KVKK aydınlatma metni**. `taslak: true` olduğu sürece sayfada "hukukçu onayı bekleniyor" uyarısı çıkar ve sayfa arama motorlarına kapalıdır |
 | [src/icerik/kariyer.md](src/icerik/kariyer.md) | **Kariyer** sayfası (/kariyer) — etiket, başlık, giriş, keşfet kutusu + gövde metni |

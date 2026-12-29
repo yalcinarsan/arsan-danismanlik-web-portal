@@ -6,6 +6,8 @@ import { getCollection } from 'astro:content';
 import Sembol from '../components/semboller/Sembol.astro';
 import VitesSemasi from '../components/semboller/VitesSemasi.astro';
 import { SERI_SEMBOL, MENU_SEMBOL } from '../lib/semboller';
+import OngoruListesi from '../components/OngoruListesi.astro';
+import { defter, DEFTER_YOLU } from '../lib/ongoru';
 
 interface Heading {
   depth: number;
@@ -45,6 +47,10 @@ const seriMakaleleri = seri
       .filter((a) => a.data.seri === seri && a.data.durum === 'yayında')
       .sort((a, b) => (a.data.seriNo ?? 0) - (b.data.seriNo ?? 0))
   : [];
+
+// Yazının adresi /makaleler/<slug>/; öngörü defteri yazıyı bu adla tanır.
+const yaziSlug = Astro.url.pathname.split('/').filter(Boolean).pop();
+const yaziOngoruleri = defter.ongoruler.filter((o) => o.yazi === yaziSlug);
 
 const currentIndex = seriMakaleleri.findIndex((a) => a.data.seriNo === seriNo);
 const prev = currentIndex > 0 ? seriMakaleleri[currentIndex - 1] : null;
@@ -141,6 +147,17 @@ const articleLd = {
       <div class="prose prose-stone max-w-none prose-headings:font-semibold prose-headings:scroll-mt-20 prose-a:text-vurgu prose-a:underline-offset-[0.18em] hover:prose-a:decoration-2 prose-figcaption:text-center prose-figcaption:text-warm-500 prose-img:cursor-zoom-in">
         <slot />
       </div>
+      {yaziOngoruleri.length > 0 && (
+        <section class="mt-16" aria-labelledby="yazi-ongoruleri">
+          <h2 id="yazi-ongoruleri" class="text-[1.35rem] font-semibold leading-tight mb-4">{defter.yazi_sonu_baslik}</h2>
+          <div class="serit"></div>
+          <OngoruListesi ongoruler={yaziOngoruleri} dar />
+          <p class="mt-4 text-sm text-warm-500">
+            Son kontrol: {defter.son_kontrol} ·
+            <a href={DEFTER_YOLU} class="text-ink underline underline-offset-[0.2em]">Öngörü defterinin tamamı</a>
+          </p>
+        </section>
+      )}
       <footer class="mt-16 pt-8 border-t border-warm-border">
         {seri && (<>
         <h2 class="text-xs font-semibold uppercase tracking-wide text-warm-500 mb-4">Serinin diğer yazıları</h2>

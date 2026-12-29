@@ -1,0 +1,128 @@
+---
+// Öngörü defteri: yazılardaki öngörülerin veriyle karşılaştırılması.
+// Bütün metin src/icerik/ongoru-defteri.md'de; bu dosya yalnız düzeni kurar.
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import OngoruIsareti from '../components/OngoruIsareti.astro';
+import { defter, type Gidisat } from '../lib/ongoru';
+
+const yazilar = new Map((await getCollection('articles')).map((a) => [a.slug as string, a]));
+const ayYil = new Intl.DateTimeFormat('tr-TR', { year: 'numeric', month: 'long', timeZone: 'UTC' });
+
+const ongoruler = defter.ongoruler.map((o) => {
+  const yazi = yazilar.get(o.yazi);
+  if (!yazi) throw new Error(`Öngörü defteri: "${o.id}" için yazı bulunamadı (${o.yazi})`);
+  return { ...o, yaziBaslik: yazi.data.title, yaziTarih: ayYil.format(yazi.data.tarih) };
+});
+
+const sayim = (['destekliyor', 'ters', 'erken'] as Gidisat[]).map((g) => ({
+  gidisat: g,
+  adet: ongoruler.filter((o) => o.gidisat === g).length,
+}));
+---
+<BaseLayout title={defter.seo_baslik} description={defter.seo_aciklama}>
+  <div class="mx-auto max-w-5xl px-4 pt-16 pb-4">
+    <header class="bas">
+      <h1>{defter.h1}</h1>
+      <p class="giris">{defter.giris}</p>
+      <ul class="sayim">
+        {sayim.map((s) => (
+          <li><OngoruIsareti gidisat={s.gidisat} /><strong>{s.adet}</strong></li>
+        ))}
+      </ul>
+      <p class="kontrol">Son kontrol: {defter.son_kontrol} · Sonraki kontrol: {defter.sonraki_kontrol}</p>
+    </header>
+    <div class="serit"></div>
+
+    <ol class="defter">
+      {ongoruler.map((o) => (
+        <li id={o.id}>
+          <div class="yan">
+            <span class="durum"><OngoruIsareti gidisat={o.gidisat} /></span>
+            <span class="vade">Vade: {o.vade}</span>
+          </div>
+          <div class="govde">
+            <h2>{o.baslik}</h2>
+            <blockquote>“{o.alinti}”</blockquote>
+            <p class="yer"><a href={`/makaleler/${o.yazi}`}>{o.yaziBaslik}</a> · {o.yaziTarih}</p>
+            {o.duzeltme && <p class="duzeltme"><strong>{o.duzeltme_tarihi} düzeltmesi:</strong> {o.duzeltme}</p>}
+            <p class="bugun"><strong>Bugün:</strong> {o.bugun}</p>
+            <details>
+              <summary>Nasıl ölçüyoruz?</summary>
+              <dl>
+                <dt>Neye bakıyoruz</dt><dd>{o.bakilan}</dd>
+                <dt>Doğru çıktı</dt><dd>{o.dogru}</dd>
+                <dt>Yanıldık</dt><dd>{o.ters}</dd>
+                <dt>Kaynak</dt>
+                <dd>
+                  {o.kaynaklar.map((k, i) => (
+                    <>{i > 0 && ' · '}<a href={k.url} target="_blank" rel="noopener">{k.ad}</a></>
+                  ))}
+                </dd>
+              </dl>
+            </details>
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    <section class="notlar">
+      {defter.notlar.map((n) => (
+        <div>
+          <h2>{n.baslik}</h2>
+          <p>{n.metin}</p>
+        </div>
+      ))}
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .bas { margin-bottom: 2.25rem; }
+  h1 { font-size: clamp(2rem, 4.2vw, 3.2rem); line-height: 1.08; letter-spacing: -.035em; margin: 0 0 1.25rem; }
+  .giris { font-size: 1.15rem; line-height: 1.6; max-width: 36em; margin: 0 0 1.75rem; }
+  .sayim { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem 2rem; margin: 0 0 .75rem; padding: 0; }
+  .sayim li { display: inline-flex; align-items: baseline; gap: .5rem; }
+  .sayim strong { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .kontrol { color: #6b6b6b; font-size: .9rem; margin: 0; }
+
+  .defter { list-style: none; margin: 0; padding: 0; }
+  .defter > li {
+    display: grid; grid-template-columns: 12rem 1fr; gap: 2.5rem; align-items: baseline;
+    padding: 2.25rem 0; border-bottom: 1px solid #d6d6d6; scroll-margin-top: 4.5rem;
+  }
+  .yan { display: grid; gap: .35rem; font-size: .95rem; }
+  .durum { font-weight: 600; }
+  .vade { color: #6b6b6b; }
+  .govde { max-width: 40rem; }
+  .govde h2 { font-size: 1.35rem; line-height: 1.3; margin: 0 0 .75rem; }
+  blockquote { margin: 0; padding-left: 1rem; border-left: 2px solid #111; font-size: 1.0625rem; line-height: 1.6; }
+  .yer { margin: .5rem 0 1rem; padding-left: calc(1rem + 2px); color: #6b6b6b; font-size: .9rem; }
+  .bugun, .duzeltme { margin: 0 0 .75rem; font-size: 1.0625rem; line-height: 1.65; }
+  .bugun strong, .duzeltme strong { font-weight: 600; }
+  a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+  a:hover { text-decoration-thickness: 2px; }
+
+  summary { cursor: pointer; display: inline-block; padding: .7rem 0; font-size: .95rem; color: #333; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: ' +'; display: inline-block; margin-left: .35em; text-decoration: none; }
+  details[open] summary::after { content: ' −'; }
+  summary:hover { text-decoration-thickness: 2px; }
+  dl { display: grid; grid-template-columns: 8.5rem 1fr; gap: .5rem 1.25rem; margin: .35rem 0 0; font-size: .95rem; line-height: 1.6; }
+  dt { font-weight: 600; }
+  dd { margin: 0; }
+
+  .notlar { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-top: 3rem; }
+  .notlar h2 { font-size: 1rem; margin: 0 0 .4rem; }
+  .notlar p { margin: 0; font-size: .95rem; line-height: 1.65; color: #333; }
+
+  @media (max-width: 760px) {
+    .defter > li { grid-template-columns: 1fr; gap: .9rem; padding: 1.75rem 0; }
+    .yan { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+    .notlar { grid-template-columns: 1fr; gap: 1.75rem; }
+    dl { grid-template-columns: 1fr; gap: .1rem; }
+    dd { margin-bottom: .7rem; }
+    .giris { font-size: 1.0625rem; }
+    .sayim { flex-direction: column; gap: .35rem; }
+  }
+</style>

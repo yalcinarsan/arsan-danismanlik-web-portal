@@ -1,0 +1,37 @@
+---
+// Kısa öngörü listesi: ana sayfada ve yazıların sonunda kullanılır.
+import OngoruIsareti from './OngoruIsareti.astro';
+import { DEFTER_YOLU, type Ongoru } from '../lib/ongoru';
+interface Props { ongoruler: Ongoru[]; dar?: boolean; }
+const { ongoruler, dar = false } = Astro.props;
+---
+<ul class:list={['liste', { dar }]}>
+  {ongoruler.map((o) => (
+    <li>
+      <span class="durum"><OngoruIsareti gidisat={o.gidisat} /></span>
+      <span class="soz">
+        <a href={`${DEFTER_YOLU}#${o.id}`}>{o.baslik}</a>
+        <span class="vade">Vade: {o.vade}</span>
+      </span>
+    </li>
+  ))}
+</ul>
+
+<style>
+  .liste { list-style: none; margin: 0; padding: 0; }
+  .liste li {
+    display: grid; grid-template-columns: 10rem 1fr; gap: 2.5rem; align-items: baseline;
+    padding: 1rem 0; border-bottom: 1px solid #d6d6d6;
+  }
+  .durum { font-size: .9rem; color: #111; }
+  .soz a { font-size: 1.15rem; font-weight: 500; line-height: 1.4; letter-spacing: -.01em; text-decoration: none; }
+  .soz a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+  .vade { display: block; color: #6b6b6b; font-size: .9rem; margin-top: .2rem; }
+  .dar li { grid-template-columns: 9rem 1fr; gap: 1.25rem; padding: .8rem 0; }
+  .dar .soz a { font-size: 1rem; }
+  @media (max-width: 760px) {
+    .liste li, .dar li { grid-template-columns: 1fr; gap: .3rem; }
+    .liste li { padding: 1rem 0; }
+    .soz a { display: inline-block; padding: .15rem 0; }
+  }
+</style>
